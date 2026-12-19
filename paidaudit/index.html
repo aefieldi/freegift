@@ -415,7 +415,24 @@ html.calmed{scroll-behavior:auto}
 .opanel .s3 b{font-weight:600}
 .onav{display:flex;justify-content:space-between;gap:10px;margin-top:18px}
 .sentence{font:italic 500 clamp(22px,5.8vw,28px)/1.3 var(--serif);margin-top:6px}
-</style></head>
+</style>
+<style id="steal-css">
+.steal{position:relative;max-width:760px;margin:0 auto;padding:70px 20px 30px}
+.steal .sk{font:italic 500 18px/1.2 var(--serif,Georgia,serif);color:#9a4f8a;margin-bottom:8px}
+.steal h2{font-family:var(--serif,Georgia,serif);font-weight:500;font-size:clamp(30px,8vw,48px);line-height:1.08;margin:0;color:var(--ink,#241a3a)}
+.steal .ssub{margin-top:12px;font-size:17px;color:var(--ink2,#54496d);max-width:46ch}
+.steal .sgrid{display:grid;gap:10px;margin-top:22px}
+.steal .sitem{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:start;padding:16px 16px 16px 18px;border-radius:20px;background:#fff;border:1.5px solid #ece4f6;box-shadow:0 10px 30px rgba(90,70,140,.08)}
+.steal .sl{font:600 12px var(--sans,system-ui);letter-spacing:.04em;color:#8a5a12;text-transform:uppercase}
+.steal .st{margin-top:4px;font-size:15.5px;line-height:1.5;color:var(--ink,#241a3a);white-space:pre-line}
+.steal .scp{min-height:44px;padding:0 16px;border-radius:999px;border:1px solid #c8b5e8;background:#faf7ff;cursor:pointer;font:500 13px var(--sans,system-ui);color:var(--ink,#241a3a);white-space:nowrap}
+.steal .sprompt{margin-top:16px;padding:22px 20px;border-radius:24px;background:linear-gradient(140deg,#062e36,#0f4a5e);color:#f4fbfb}
+.steal .sprompt .sl{color:#F1DBA6}
+.steal .sprompt pre{margin:10px 0 0;white-space:pre-wrap;font:14.5px/1.55 var(--sans,system-ui);color:#f4fbfb;max-height:260px;overflow:auto}
+.steal .sprompt .note{margin-top:10px;font-size:13px;color:rgba(244,251,251,.7)}
+.steal .sprompt .scp{margin-top:14px;background:linear-gradient(120deg,#fcf0b9,#F1DBA6 35%,#D9AE5C 70%,#f3c08e);border:0;color:#2a1a33;font-weight:600}
+</style>
+</head>
 <body>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -605,6 +622,22 @@ html.calmed{scroll-behavior:auto}
   <p class="copied" id="copiedMsg" aria-live="polite"></p>
 </section>
 
+<!-- STEAL THIS -->
+<section class="steal" id="steal" aria-label="Steal this"><div class="sk">Steal this</div><h2>My booking page and intake, ready to paste</h2><p class="ssub">The shape I use for a paid audit. Fill in the brackets and you can open spots this week.</p><div class="sgrid"><div class="sitem"><div><div class="sl">Booking page</div><div class="st" id="st-s1-0">[Name of your audit]
+A 60-minute [your topic] audit, just us.
+Before we meet, I review your [what you look at] and prepare your custom audit.
+On the call we find your #1 bottleneck and map your next 3 steps.
+You leave with a written game plan you keep.
+[Your price] · Limited availability.</div></div><button class="scp" data-t="st-s1-0">Copy</button></div><div class="sitem"><div><div class="sl">Intake question 1</div><div class="st" id="st-s1-1">What do you sell right now, and for how much?</div></div><button class="scp" data-t="st-s1-1">Copy</button></div><div class="sitem"><div><div class="sl">Intake question 2</div><div class="st" id="st-s1-2">Where do your clients come from today?</div></div><button class="scp" data-t="st-s1-2">Copy</button></div><div class="sitem"><div><div class="sl">Intake question 3</div><div class="st" id="st-s1-3">What have you already tried that didn&#x27;t work?</div></div><button class="scp" data-t="st-s1-3">Copy</button></div><div class="sitem"><div><div class="sl">Intake question 4</div><div class="st" id="st-s1-4">If this hour goes perfectly, what do you walk away with?</div></div><button class="scp" data-t="st-s1-4">Copy</button></div><div class="sitem"><div><div class="sl">Intake question 5</div><div class="st" id="st-s1-5">If we find the fix, are you ready to act on it in the next 30 days?</div></div><button class="scp" data-t="st-s1-5">Copy</button></div></div><div class="sprompt"><div class="sl">Your Claude prompt</div><pre id="st-s1-p">Here&#x27;s my audit sketch from The Strategy Audit Framework:
+[paste your result]
+
+Write three things for my paid audit:
+1. My booking page, under 150 words, in my voice: what it is, what I prepare before we meet, what they leave with, and &quot;limited availability&quot;
+2. Six intake questions that tell me everything I need to prepare
+3. The outline of the audit document I prepare before each call, section by section
+
+Keep it simple and specific to what I do. No hype, no guarantees.</pre><p class="note">Paste it into Claude (or ChatGPT) with your result from this page.</p><button class="scp" data-t="st-s1-p">Copy the prompt</button></div></section>
+<!-- /STEAL THIS -->
 <!-- 7 BRIDGE -->
 <section class="sec" style="padding-top:10px">
   <div class="k rv"><span class="num">7</span>What's next</div>
@@ -957,4 +990,10 @@ window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.ho
 }
 </script>
 
+
+<script id="steal-js">
+document.addEventListener("click",function(e){var b=e.target.closest(".steal .scp");if(!b)return;var t=document.getElementById(b.dataset.t);if(!t)return;var s=t.innerText,o=b.textContent;
+function done(ok){b.textContent=ok?"Copied ✓":"Select and copy";setTimeout(function(){b.textContent=o},1600)}
+try{navigator.clipboard.writeText(s).then(function(){done(true)},function(){done(false)})}catch(x){done(false)}});
+</script>
 </body></html>

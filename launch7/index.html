@@ -431,6 +431,14 @@ html.calmed .bub{display:none}
 @media (prefers-reduced-motion:reduce){.lxd,.lxdone,.lxwhat,.lxbtns{animation:none;opacity:1;transform:none}.lxbg i{animation:none}}
 html.calmed .lxd,html.calmed .lxdone,html.calmed .lxwhat,html.calmed .lxbtns{animation:none;opacity:1;transform:none}html.calmed .lxbg i{animation:none}
 </style>
+<style id="fix-css">
+.qplain{font:600 clamp(28px,6vw,44px)/1.2 var(--serif);color:var(--ink);margin-top:6px;max-width:22ch}
+.qplain span{background:linear-gradient(100deg,#7b5ce6,#5fa8dc 55%,#5ec2bc);-webkit-background-clip:text;background-clip:text;color:transparent}
+.resbtns{display:flex;flex-direction:column;align-items:center;gap:12px;margin-top:20px;text-align:center}
+.gbtn{width:100%;max-width:460px;min-height:60px;font-size:18px;color:#fff;background:linear-gradient(95deg,#7b5ce6,#6a8fe0 50%,#5ec2bc);box-shadow:0 12px 34px rgba(123,92,230,.35),inset 0 1px 0 rgba(255,255,255,.35)}
+.copyonly.on{display:flex;flex-direction:column;align-items:center;text-align:center}
+#copiedMsg,#copiedMsg2{text-align:center}
+</style>
 </head>
 <body>
 
@@ -461,7 +469,7 @@ html.calmed .lxd,html.calmed .lxdone,html.calmed .lxwhat,html.calmed .lxbtns{ani
 
 <header class="top" id="top">
   <nav class="nav" id="nav" aria-label="Sections">
-    <a href="#asked">You asked</a><a href="#answer">The answer</a><a href="#story">My story</a><a href="#light">The lighthouse</a><a href="#tool">Your turn</a><a href="#price">Your price</a><a href="#result">Your launch</a><a href="#next">Next step</a>
+    <a href="#asked">The question</a><a href="#answer">The answer</a><a href="#story">My story</a><a href="#light">The lighthouse</a><a href="#tool">Your turn</a><a href="#price">Your price</a><a href="#result">Your launch</a><a href="#next">Next step</a>
   </nav>
   <a class="count" id="count" href="#result" aria-live="polite" aria-label="Lamps lit"><span class="pp" id="pp"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><span><b id="lit">0</b> of 7<span class="wd"> lit</span></span></a>
   <button class="calm" id="calm" aria-pressed="false" title="Turn motion down"><svg><use href="#i-moon"/></svg><span>Calm water</span></button>
@@ -489,12 +497,11 @@ html.calmed .lxd,html.calmed .lxdone,html.calmed .lxwhat,html.calmed .lxbtns{ani
 </section>
 <div class="surface" aria-hidden="true"></div>
 
-<!-- 1 YOU ASKED -->
+<!-- 1 THE QUESTION -->
 <section class="sec" id="asked">
-  <div class="k rv"><span class="num">1</span>You asked</div>
-  <p class="quote rv" id="quote" style="--i:1"><span class="ph" style="--i:0">“I want to have a lot of things created </span><span class="ph" style="--i:1">and in there </span><span class="ph" style="--i:2">before I'm starting to invite people in.”</span></p>
-  <p class="cite rv" style="--i:2">The question I get over and over</p>
-  <p class="after rv" style="--i:3">Love you. Please don't.</p>
+  <div class="k rv"><span class="num">1</span>The question I get over and over</div>
+  <h2 class="qplain rv" style="--i:1">You want a lot created in your community <span>before you invite anyone in.</span></h2>
+  <p class="after rv" style="--i:2">I get it. And I love you. <b>Please don't.</b> Here's why, and what to do instead.</p>
 </section>
 
 <!-- 2 SHORT ANSWER -->
@@ -645,8 +652,8 @@ html.calmed .lxd,html.calmed .lxdone,html.calmed .lxwhat,html.calmed .lxbtns{ani
   <div class="k rv"><span class="num">7</span>Your result</div>
   <h2 class="rv" style="--i:1">Your launch, <em class="o">trimmed.</em></h2>
   <div class="glass result rv" style="--i:2" id="resCard"></div>
-  <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:16px" class="rv">
-    <button class="btn" id="copyRes">Copy my result</button>
+  <div class="resbtns rv">
+    <button class="btn gbtn" id="copyRes">Copy my result</button>
     <button class="soft tap" id="resetAll">Start over</button>
   </div>
   <p class="copied" id="copiedMsg" aria-live="polite"></p>
@@ -696,7 +703,7 @@ html.calmed .lxd,html.calmed .lxdone,html.calmed .lxwhat,html.calmed .lxbtns{ani
         <button class="btn" type="submit" id="fBtn">Send it to Amanda ✨</button>
         <p class="msg" id="fMsg" role="status" aria-live="polite"></p>
       </form>
-      <div class="copyonly" id="copyonly"><button class="soft tap" id="copyRes2">Copy my result</button><p class="msg" id="copiedMsg2" aria-live="polite"></p></div>
+      <div class="copyonly" id="copyonly"><button class="btn gbtn" id="copyRes2">Copy my result</button><p class="msg" id="copiedMsg2" aria-live="polite"></p></div>
     </div>
   </section>
 </div>
@@ -1045,7 +1052,7 @@ function renderAll(){renderCount();renderLH();renderPrice();renderResult();rende
 /* ---------- scroll system ---------- */
 const seen={};
 const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){en.target.classList.add("in");
-  if(en.target.id==="asked"&&!seen.asked){seen.asked=1;$("quote").classList.add("go")}
+  if(en.target.id==="asked"&&!seen.asked){seen.asked=1;0}
   if(en.target.id==="strand"&&!seen.strand){seen.strand=1;$("strand").classList.add("go")}
   if(en.target.id==="split"&&!seen.split){seen.split=1;setTimeout(nudge,700)}
 }}),{threshold:.2,rootMargin:"0px 0px -8% 0px"});

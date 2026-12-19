@@ -1,0 +1,707 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Before You Hire Another Coach</title>
+<meta name="claude:search" content="An interactive guide for choosing a coach well, from Spiritual Business Skool. The reader dives through an opal sunset ocean, flips truth cards, watches a compass lock onto one coach, opens shells to collect the coaching pains that fit them, takes a four-question coach check and gets a personal compass reading before the Strategy Audit invitation. Mermaid, pearl and deep-teal look, like a luxury wellness app.">
+<meta name="color-scheme" content="dark">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@1,500;1,600&family=Poppins:wght@400;500;600;800&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* ---------- tokens ---------- */
+:root{
+  color-scheme:dark;
+  --abyss:#03161c; --deep:#06262e; --teal:#0b3d47; --lagoon:#127079;
+  --aqua:#8fe6df; --rose:#fdc2c9; --pink:#f49ac1; --lilac:#c6b4f6; --lav:#9d8cf0;
+  --sunbeam:#fcf0b9; --gold:#e9c27a; --peach:#ffb38a;
+  --foam:#effaf7; --mist:rgba(239,250,247,.74); --faint:rgba(239,250,247,.5);
+  --pearl:#fff8f4; --plum:#2c1838; --plum2:#5a3d6b;
+  --opal:linear-gradient(120deg,#fdc2c9,#c6b4f6,#8fe6df,#c9f3dc,#fcf0b9,#fdc2c9);
+  --script:linear-gradient(100deg,#fdc2c9 0%,#f49ac1 22%,#c6b4f6 45%,#8fe6df 65%,#fcf0b9 82%,#fdc2c9 100%);
+  --cta:linear-gradient(120deg,#fcf0b9,#e9c27a 45%,#ffb38a);
+  --display:"Poppins",ui-rounded,"SF Pro Rounded",system-ui,sans-serif;
+  --serif:"Playfair Display","Bodoni 72",Didot,Georgia,serif;
+  --mono:"DM Mono",ui-monospace,"SF Mono",Menlo,monospace;
+  --r-xl:32px; --r-lg:24px; --r-md:16px;
+  --ease:cubic-bezier(.22,1,.36,1);
+  --spring:linear(0,.009,.035 2.1%,.141,.281 6.7%,.723 12.9%,.938 16.7%,1.017,1.077,1.121,1.149 24.3%,1.159,1.163,1.161,1.154 29.9%,1.129 32.8%,1.051 39.6%,1.017 43.1%,.991,.977 51%,.974 53.8%,.975 57.1%,.997 69.8%,1.003 76.9%,1);
+  --d:0;
+}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;color:var(--foam);font:16px/1.6 var(--display);overflow-x:clip;background:var(--abyss);-webkit-font-smoothing:antialiased}
+a{color:var(--aqua)}
+button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--sunbeam);outline-offset:3px;border-radius:12px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+/* ---------- ocean that darkens as you dive ---------- */
+.bg,.bg2,.caus{position:fixed;inset:0;z-index:-3;pointer-events:none}
+.bg{background:radial-gradient(120% 60% at 80% 0%,#1b7f86 0,transparent 60%),linear-gradient(180deg,#0f5560,#08343e 60%,#06262e)}
+.bg2{background:radial-gradient(90% 50% at 20% 100%,#2a1d4d55 0,transparent 70%),linear-gradient(180deg,#05212a,#020f14);opacity:var(--d)}
+.caus{z-index:-2;inset:-25%;opacity:calc(.22 - var(--d)*.16);mix-blend-mode:screen;filter:blur(22px);
+  background:radial-gradient(18% 9% at 30% 30%,#8fe6df 0,transparent 70%),radial-gradient(14% 8% at 70% 40%,#c6b4f6 0,transparent 70%),radial-gradient(20% 7% at 50% 70%,#fdc2c9 0,transparent 70%),radial-gradient(12% 10% at 20% 80%,#8fe6df 0,transparent 70%);
+  animation:drift 22s ease-in-out infinite alternate}
+@keyframes drift{to{transform:translate(6%,-4%) rotate(8deg) scale(1.1)}}
+.floaters{position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden}
+.bub{position:absolute;bottom:-40px;border-radius:50%;
+  background:radial-gradient(circle at 32% 30%,rgba(255,255,255,.9) 0 8%,rgba(255,255,255,.12) 22%,rgba(198,180,246,.08) 60%,rgba(143,230,223,.25) 100%);
+  border:1px solid rgba(253,194,201,.35);animation:rise linear infinite}
+@keyframes rise{0%{transform:translate(0,0)}50%{transform:translate(14px,-55vh)}100%{transform:translate(-8px,-115vh);opacity:0}}
+
+/* ---------- top bar + depth gauge ---------- */
+.top{position:fixed;top:0;left:0;right:0;z-index:40;display:flex;align-items:center;gap:10px;padding:10px 14px;
+  background:linear-gradient(180deg,rgba(3,22,28,.75),rgba(3,22,28,0));backdrop-filter:blur(6px)}
+.brand{font:600 12px/1.2 var(--display);letter-spacing:.02em;color:var(--mist);flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pill{display:inline-flex;align-items:center;gap:6px;padding:7px 11px;border-radius:999px;font:500 11px var(--mono);letter-spacing:.06em;text-transform:uppercase;
+  background:rgba(255,255,255,.07);border:1px solid rgba(253,194,201,.28);white-space:nowrap}
+.pill b{color:var(--sunbeam);font-weight:500}
+.calmbtn{cursor:pointer;min-height:36px}
+.calmbtn[aria-pressed=true]{background:rgba(143,230,223,.18)}
+.gauge{position:fixed;right:4px;top:50%;transform:translateY(-50%);height:46vh;width:4px;border-radius:9px;background:rgba(255,255,255,.1);z-index:30}
+.gauge i{position:absolute;left:0;top:0;width:100%;height:calc(var(--p,0)*100%);border-radius:9px;background:linear-gradient(180deg,var(--sunbeam),var(--pink),var(--lilac),var(--aqua))}
+.gauge s{position:absolute;left:50%;top:calc(var(--p,0)*100%);width:14px;height:14px;margin:-7px 0 0 -7px;border-radius:50%;
+  background:radial-gradient(circle at 35% 30%,#fff,#fdc2c9 55%,#c6b4f6);box-shadow:0 0 14px #fdc2c9aa}
+.gauge ol{display:none;list-style:none;margin:0;padding:0}
+@media(min-width:900px){.gauge{right:26px}.gauge ol{display:block}
+  .gauge li{position:absolute;right:16px;transform:translateY(-50%);font:500 10px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--faint);white-space:nowrap;transition:color .4s}
+  .gauge li.on{color:var(--sunbeam)}}
+
+/* ---------- type ---------- */
+.lab{font:500 11px/1.3 var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--aqua)}
+h1,h2{font-family:var(--display);font-weight:800;text-transform:uppercase;letter-spacing:-.01em;line-height:1.02;margin:0;color:#fff;text-wrap:balance}
+h1{font-size:clamp(38px,10.5vw,78px)}
+h2{font-size:clamp(28px,7.4vw,52px)}
+h1 em,h2 em,.script{display:block;font:italic 500 1.12em/1.05 var(--serif);text-transform:none;letter-spacing:0;padding:.04em .08em .12em 0;
+  background:var(--script);background-size:260% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shim 7s linear infinite}
+h2 em.inl{display:inline}
+@keyframes shim{to{background-position:-260% 0}}
+p{margin:0}
+.lede{font-size:17px;color:var(--mist);max-width:30ch}
+.big{font:italic 500 clamp(64px,20vw,150px)/.9 var(--serif);background:var(--script);background-size:260% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shim 7s linear infinite}
+
+/* ---------- layout ---------- */
+.sec{position:relative;padding:96px 22px 96px;max-width:760px;margin:0 auto}
+.head{display:flex;align-items:center;gap:12px;margin-bottom:18px}
+.badge{flex:none;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;
+  font:italic 600 26px/1 var(--serif);color:#3a2a10;background:radial-gradient(circle at 35% 30%,#fffbe6,#fcf0b9 45%,#e9c27a);
+  box-shadow:0 0 0 2px rgba(233,194,122,.55),0 0 0 6px rgba(233,194,122,.12),0 8px 24px rgba(233,194,122,.25)}
+.sub{margin-top:14px;color:var(--mist);font-size:16px;max-width:34ch}
+
+/* glass with pearly border */
+.glass{position:relative;border-radius:var(--r-lg);background:linear-gradient(160deg,rgba(255,255,255,.11),rgba(255,255,255,.035));
+  backdrop-filter:blur(14px) saturate(140%);-webkit-backdrop-filter:blur(14px) saturate(140%);box-shadow:0 20px 50px rgba(0,10,14,.35)}
+.glass::before,.holo::before{content:"";position:absolute;inset:0;border-radius:inherit;padding:1.2px;background:var(--opal);
+  -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none;opacity:.75}
+/* light holographic box, plum text */
+.holo{position:relative;border-radius:var(--r-lg);color:var(--plum);
+  background:radial-gradient(120% 90% at 0% 0%,#ffe3ea 0,transparent 55%),radial-gradient(120% 90% at 100% 100%,#d9f7f2 0,transparent 55%),linear-gradient(135deg,#fff8f4,#efe7ff 50%,#fff6dc);
+  box-shadow:0 24px 60px rgba(0,10,14,.4)}
+.holo::before{opacity:1}
+
+/* buttons */
+.btn{position:relative;overflow:hidden;display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:14px 26px;border:0;border-radius:999px;cursor:pointer;
+  font:700 16px/1.1 var(--display);color:#2a1630;text-decoration:none;background:var(--cta);box-shadow:0 10px 30px rgba(233,194,122,.35),inset 0 1px 0 #fff8;
+  transition:transform .6s var(--spring),box-shadow .3s}
+.btn::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.75) 48%,transparent 62%);transform:translateX(-120%);animation:sweep 3.4s var(--ease) infinite}
+@keyframes sweep{60%,100%{transform:translateX(120%)}}
+.ghost{background:rgba(255,255,255,.08);color:var(--foam);box-shadow:none;border:1px solid rgba(253,194,201,.35)}
+.ghost::after{display:none}
+.tap{transition:transform .6s var(--spring)}
+.tap:active,.btn:active{transform:scale(.94)}
+.rip{position:absolute;border-radius:50%;pointer-events:none;background:rgba(255,255,255,.55);transform:scale(0);animation:rip .7s var(--ease) forwards}
+@keyframes rip{to{transform:scale(1);opacity:0}}
+
+/* reveals */
+.rv{opacity:0;transform:translateY(34px);transition:opacity 1s var(--ease),transform 1.1s var(--ease);transition-delay:calc(var(--i,0)*110ms)}
+.in .rv,.rv.in{opacity:1;transform:none}
+.ph{display:inline;opacity:.12;filter:blur(3px);transition:opacity .8s var(--ease),filter .8s var(--ease);transition-delay:calc(var(--i,0)*420ms)}
+.in .ph{opacity:1;filter:none}
+
+/* wave divider */
+.wave{display:block;width:100%;height:46px}
+
+/* ---------- hero ---------- */
+.hero{position:relative;min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden;isolation:isolate}
+.sky{position:absolute;inset:0 0 44% 0;z-index:-3;background:linear-gradient(180deg,#7d6ad6 0%,#c58fd8 26%,#f6a9c7 52%,#ffc9a8 74%,#fcf0b9 100%)}
+.sky::after{content:"";position:absolute;inset:0;background:radial-gradient(40% 25% at 25% 30%,#ffffff44,transparent 70%),radial-gradient(35% 20% at 78% 22%,#ffe3ea55,transparent 70%)}
+.sun{position:absolute;left:50%;top:56%;width:120px;height:120px;margin:-60px;border-radius:50%;z-index:-2;
+  background:radial-gradient(circle,#fffbe6 0,#fcf0b9 40%,#ffb38a 70%,transparent 72%);box-shadow:0 0 90px 40px #ffd3a866;animation:sunb 6s ease-in-out infinite alternate}
+@keyframes sunb{to{transform:translateY(8px) scale(1.04)}}
+.sea{position:absolute;inset:56% 0 0 0;z-index:-1;background:linear-gradient(180deg,#e6a7c9 0,#8fc9d9 6%,#2d8d98 22%,#0f5560 55%,#08343e 100%)}
+.glint{position:absolute;left:50%;top:0;width:44%;height:60%;transform:translateX(-50%);
+  background:repeating-linear-gradient(180deg,#fff6d8 0 2px,transparent 2px 9px);-webkit-mask:radial-gradient(50% 100% at 50% 0,#000,transparent);mask:radial-gradient(50% 100% at 50% 0,#000,transparent);
+  opacity:.55;animation:glint 2.6s ease-in-out infinite alternate}
+@keyframes glint{to{opacity:.25;transform:translateX(-50%) scaleX(1.25)}}
+.waves{position:absolute;left:0;top:-18px;width:200%;height:46px;animation:roll 12s linear infinite}
+.waves.w2{top:-8px;animation-duration:18s;opacity:.7}
+@keyframes roll{to{transform:translateX(-50%)}}
+.hcopy{padding:0 22px 40px;max-width:760px;margin:0 auto;width:100%}
+.hcopy h1{text-shadow:0 4px 30px rgba(3,22,28,.5)}
+.w{display:inline-block;opacity:0;transform:translateY(.5em) rotate(2deg);animation:wup 1s var(--ease) forwards;animation-delay:calc(.25s + var(--i)*.12s)}
+@keyframes wup{to{opacity:1;transform:none}}
+h1 em.w{display:block;width:max-content;filter:drop-shadow(0 2px 14px rgba(3,22,28,.45))}
+.hcopy .lede{margin-top:16px;opacity:0;animation:wup 1s var(--ease) 1.2s forwards}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px;opacity:0;animation:wup 1s var(--ease) 1.4s forwards}
+.dive{margin-top:26px;display:inline-flex;flex-direction:column;align-items:center;gap:6px;text-decoration:none;color:var(--foam);font:500 11px var(--mono);letter-spacing:.2em;text-transform:uppercase;opacity:0;animation:wup 1s var(--ease) 1.7s forwards}
+.dive span{width:30px;height:46px;border-radius:20px;border:1.5px solid rgba(253,194,201,.6);position:relative}
+.dive span::after{content:"";position:absolute;left:50%;top:8px;width:8px;height:8px;margin-left:-4px;border-radius:50%;background:var(--rose);animation:dot 1.8s var(--ease) infinite}
+@keyframes dot{70%{transform:translateY(20px);opacity:0}100%{opacity:0}}
+
+/* ---------- shallows quote ---------- */
+.quote{font:italic 500 clamp(28px,7.6vw,48px)/1.18 var(--serif);color:#fff;margin:6px 0 0}
+.quote .ph:nth-child(2){color:var(--rose)}
+.cite{margin-top:18px;font:500 11px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--faint)}
+.after{margin-top:40px;font-size:19px;font-weight:600}
+
+/* ---------- carousel ---------- */
+.rail{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:10px 22px 22px;margin:0 -22px;scrollbar-width:none}
+.rail::-webkit-scrollbar{display:none}
+.rail>*{flex:0 0 min(80%,320px);scroll-snap-align:center}
+.ctrl{display:flex;align-items:center;gap:10px;margin-top:4px}
+.ctrl .count{flex:1;font:500 11px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--mist)}
+.ctrl .count b{color:var(--sunbeam);font-weight:500}
+.arrow{width:44px;height:44px;border-radius:50%;border:1px solid rgba(253,194,201,.35);background:rgba(255,255,255,.06);cursor:pointer;display:grid;place-items:center}
+.meter{height:4px;border-radius:9px;background:rgba(255,255,255,.1);margin-top:12px;overflow:hidden}
+.meter i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--pink),var(--lilac),var(--aqua));transition:width .8s var(--spring)}
+
+/* flip cards */
+.flip{perspective:1100px;height:300px;cursor:pointer;border:0;padding:0;background:none;text-align:left}
+.flip .in3{position:relative;width:100%;height:100%;transform-style:preserve-3d;transition:transform .9s var(--spring)}
+.flip.on .in3{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;padding:24px;display:flex;flex-direction:column;justify-content:space-between}
+.face.back{transform:rotateY(180deg)}
+.face .n{font:italic 600 44px/1 var(--serif);color:var(--gold)}
+.face .t{font:800 26px/1.08 var(--display);text-transform:uppercase;color:#fff}
+.face.back .t{font:italic 500 25px/1.25 var(--serif);text-transform:none;color:var(--plum)}
+.hint{font:500 10px var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--faint)}
+.face.back .hint{color:var(--plum2)}
+.face svg{width:40px;height:40px}
+
+/* ---------- signature compass ---------- */
+.sig{height:330vh;position:relative}
+.stick{position:sticky;top:0;height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:70px 22px 30px;text-align:center;overflow:hidden}
+.stick .lab{margin-bottom:10px}
+.compass{width:min(78vw,52svh,420px);aspect-ratio:1;margin:8px 0 14px;filter:drop-shadow(0 20px 40px rgba(0,0,0,.35))}
+.compass .pr{transition:opacity .35s,filter .35s;opacity:.35}
+.compass .pr.lit{opacity:1;filter:drop-shadow(0 0 6px #fdc2c9)}
+.compass .pr.win{opacity:1;filter:drop-shadow(0 0 10px #fcf0b9) drop-shadow(0 0 22px #e9c27a)}
+.compass .pr.dim{opacity:.12}
+.lines{position:relative;height:96px;width:100%;max-width:560px}
+.line{position:absolute;inset:0;display:grid;place-items:center;font:italic 500 clamp(24px,6.4vw,38px)/1.15 var(--serif);color:#fff;opacity:0;visibility:hidden;transform:translateY(14px);transition:opacity .35s var(--ease),transform .5s var(--ease),visibility 0s .35s}
+.line.on{opacity:1;visibility:visible;transform:none;transition:opacity .6s var(--ease) .15s,transform .7s var(--ease) .15s,visibility 0s}
+.line b{font-weight:500;color:var(--rose)}
+.readout{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
+
+/* ---------- luminous story ---------- */
+.lum{position:relative;color:var(--plum);
+  background:radial-gradient(60% 40% at 90% 10%,#ffd7e3 0,transparent 70%),radial-gradient(60% 50% at 0% 70%,#d6f6f1 0,transparent 70%),radial-gradient(50% 40% at 80% 90%,#e8defe 0,transparent 70%),linear-gradient(180deg,#fff4f2,#fdf6ec)}
+.lum .lab{color:#9a4f86}
+.lum h2{color:var(--plum)}
+.lum h2 em,.lum .big{background-image:linear-gradient(100deg,#b44a8b,#7458c9 30%,#127a80 55%,#b9772a 78%,#b44a8b)}
+.storyrows{display:grid;gap:16px;margin-top:26px}
+.srow{display:flex;gap:14px;align-items:flex-start;font-size:19px;line-height:1.4;font-weight:500}
+.srow svg{flex:none;width:26px;height:26px;margin-top:2px}
+.pull{margin-top:34px;padding:24px 22px;font:italic 500 clamp(22px,5.6vw,30px)/1.3 var(--serif)}
+.lighthouse{position:absolute;right:8px;top:70px;width:90px;opacity:.85}
+@media(min-width:700px){.lighthouse{width:130px;right:20px}}
+
+/* ---------- shells ---------- */
+.shell{height:360px;padding:22px;display:flex;flex-direction:column;align-items:center;text-align:center;cursor:pointer;border:0;color:var(--foam);font:inherit}
+.shell svg.sh{width:150px;height:125px;overflow:visible}
+.shell .lid{transform-box:view-box;transform-origin:60px 64px;transition:transform .9s var(--spring)}
+.shell .pearlb{transform-box:fill-box;transform-origin:center;transform:scale(0);transition:transform .8s var(--spring) .15s}
+.shell.open .lid{transform:translateY(-16px) scaleY(.62) rotate(-6deg)}
+.shell.open .pearlb{transform:scale(1)}
+.shell .nm{margin-top:8px;font:800 19px/1.1 var(--display);text-transform:uppercase}
+.shell .rule{margin-top:10px;font:italic 500 23px/1.2 var(--serif);color:var(--rose);display:none}
+.shell .more{margin-top:8px;font-size:14px;color:var(--mist);display:none}
+.shell.open .rule,.shell.open .more{display:block;animation:wup .7s var(--ease) both}
+.shell .closedhint{margin-top:auto}
+.shell.open .closedhint{display:none}
+.me{margin-top:auto;display:none;min-height:46px;padding:10px 18px;font-size:14px}
+.shell.open .me{display:inline-flex}
+.me[aria-pressed=true]{background:linear-gradient(120deg,#fdc2c9,#c6b4f6);color:var(--plum)}
+.chest{display:flex;align-items:center;gap:14px;margin-top:16px;padding:14px 16px}
+.chest svg{width:58px;height:50px;flex:none}
+.chest .ct{flex:1}
+.chest .ct b{display:block;font:800 20px/1.1 var(--display);text-transform:uppercase}
+.chest .dots{display:flex;gap:6px;margin-top:8px}
+.chest .dots i{width:13px;height:13px;border-radius:50%;background:rgba(255,255,255,.12);border:1px solid rgba(253,194,201,.3);transition:transform .6s var(--spring)}
+.chest .dots i.f{background:radial-gradient(circle at 35% 30%,#fff,#fdc2c9 55%,#c6b4f6);transform:scale(1.15);box-shadow:0 0 10px #fdc2c9aa}
+.chest.pulse svg{animation:pul .7s var(--spring)}
+@keyframes pul{40%{transform:scale(1.18) rotate(-4deg)}}
+.fly{position:fixed;z-index:60;width:18px;height:18px;border-radius:50%;pointer-events:none;background:radial-gradient(circle at 35% 30%,#fff,#fdc2c9 55%,#c6b4f6);box-shadow:0 0 16px #fdc2c9;transition:transform .85s cubic-bezier(.5,-0.45,.55,1),opacity .2s .75s}
+
+/* ---------- coach check ---------- */
+.qcard{padding:26px 22px;min-height:330px;display:flex;flex-direction:column}
+.qtop{display:flex;justify-content:space-between;align-items:center}
+.qdots{display:flex;gap:6px}
+.qdots i{width:22px;height:4px;border-radius:4px;background:rgba(255,255,255,.15);transition:background .4s}
+.qdots i.f{background:linear-gradient(90deg,var(--pink),var(--aqua))}
+.qtext{margin:26px 0 22px;font:italic 500 clamp(26px,6.6vw,36px)/1.18 var(--serif);color:#fff;animation:wup .6s var(--ease) both}
+.qbtns{display:grid;gap:10px;margin-top:auto}
+.qbtns .btn{width:100%}
+.back{margin-top:12px;background:none;border:0;color:var(--mist);font:500 11px var(--mono);letter-spacing:.14em;text-transform:uppercase;cursor:pointer;min-height:40px;align-self:flex-start}
+
+/* ---------- result ---------- */
+.result{padding:28px 22px}
+.score{display:flex;align-items:baseline;gap:12px}
+.score .big{font-size:clamp(64px,18vw,110px)}
+.verdict{font:800 22px/1.1 var(--display);text-transform:uppercase;color:var(--plum)}
+.vtext{margin-top:8px;font-size:16px;color:var(--plum2)}
+.rrow{display:flex;gap:14px;align-items:flex-start;padding:14px 0;border-top:1px solid rgba(90,61,107,.15)}
+.rrow svg{flex:none;width:28px;height:28px}
+.rrow b{display:block;font:800 13px/1.2 var(--display);text-transform:uppercase;letter-spacing:.04em;color:var(--plum2)}
+.rrow span{font:italic 500 22px/1.25 var(--serif);color:var(--plum)}
+.close{margin-top:18px;padding-top:18px;border-top:1px solid rgba(90,61,107,.15);font:italic 500 21px/1.35 var(--serif);color:#7a3e74}
+.empty{color:var(--plum2);font-size:15px}
+.empty a{color:#7a3e74;font-weight:600}
+
+/* ---------- audit tabs ---------- */
+.tabs{display:flex;gap:6px;padding:5px;border-radius:999px;background:rgba(255,255,255,.07);overflow-x:auto;scrollbar-width:none;margin-top:22px}
+.tabs button{flex:1 0 auto;min-height:44px;padding:8px 14px;border:0;border-radius:999px;background:none;cursor:pointer;font:600 14px var(--display);color:var(--mist);transition:background .4s,color .4s}
+.tabs button[aria-selected=true]{background:linear-gradient(120deg,#fdc2c9,#c6b4f6);color:var(--plum)}
+.panel{margin-top:14px;padding:26px 22px;min-height:200px}
+.panel .pt{font:italic 500 clamp(24px,6vw,32px)/1.2 var(--serif);color:#fff}
+.panel .pd{margin-top:12px;color:var(--mist)}
+.steps3{display:grid;gap:8px;margin-top:14px}
+.steps3 div{display:flex;gap:10px;align-items:center;font-size:15px}
+.steps3 i{flex:none;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font:italic 600 15px var(--serif);font-style:italic;color:#3a2a10;background:var(--cta)}
+.small{font-size:13px;color:var(--faint)}
+.faq{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.faq button{min-height:44px;padding:10px 16px;border-radius:999px;border:1px solid rgba(253,194,201,.35);background:rgba(255,255,255,.06);cursor:pointer;font:500 14px var(--display)}
+.faq button[aria-expanded=true]{background:rgba(253,194,201,.2);border-color:var(--rose)}
+.ans{margin-top:12px;padding:18px 20px;font-size:16px;min-height:0}
+.ans:empty{display:none}
+
+/* ---------- CTA ---------- */
+.cta{text-align:center;padding:34px 22px}
+.cta .tailor{font:italic 500 clamp(24px,6.2vw,34px)/1.28 var(--serif);color:var(--plum)}
+.cta .tailor b{font-weight:600;color:#9a3f84}
+.cta .btn{margin-top:24px;width:100%;max-width:420px}
+.cta .note{margin-top:12px;font-size:13px;color:var(--plum2)}
+.soft{display:inline-block;margin-top:18px;color:#7a3e74;font-weight:600;text-decoration:none;border-bottom:1px solid #c6b4f6;padding-bottom:2px}
+.lead-optin{display:none;gap:10px;max-width:420px;margin:24px auto 0;text-align:left}
+.lead-optin.on{display:grid}
+.lead-optin label{font-size:14px;color:var(--plum2)}
+.lead-optin input:not([type=checkbox]){display:block;width:100%;margin-top:4px;padding:12px;border-radius:12px;border:1px solid #d8c9ef;background:#fff;color:var(--plum);font:16px var(--display)}
+.lead-optin .lo-consent{display:flex;gap:8px;align-items:flex-start}
+.lead-optin .lo-msg{min-height:1.2em;margin:0;font-size:14px;color:var(--plum)}
+.foot{padding:40px 22px 70px;text-align:center;font-size:13px;color:var(--faint)}
+.foot svg{width:30px;height:30px;display:block;margin:0 auto 10px}
+
+/* bursts + trail */
+.pop{position:fixed;z-index:70;pointer-events:none;border-radius:50%;border:1px solid rgba(255,255,255,.8);
+  background:radial-gradient(circle at 35% 30%,#fff 0 15%,rgba(253,194,201,.35) 60%,rgba(143,230,223,.3));animation:pop .9s var(--ease) forwards}
+@keyframes pop{to{transform:translate(var(--x),var(--y)) scale(.3);opacity:0}}
+.trail{position:fixed;z-index:20;pointer-events:none;border-radius:50%;border:1px solid rgba(253,194,201,.55);animation:tr 1.4s ease-out forwards}
+@keyframes tr{to{transform:translateY(-60px) scale(.4);opacity:0}}
+
+/* calm water: reduced motion */
+@media (prefers-reduced-motion:reduce){html:not(.motion) *{animation:none!important;transition-duration:.01ms!important;transition-delay:0s!important;scroll-behavior:auto!important}}
+.calm *{animation:none!important;transition-duration:.01ms!important;transition-delay:0s!important}
+.calm html{scroll-behavior:auto}
+.calm .w,.calm .hcopy .lede,.calm .chips,.calm .dive{opacity:1;transform:none}
+.calm .rv,.calm .ph{opacity:1;transform:none;filter:none}
+@media (prefers-reduced-motion:reduce){html:not(.motion) .w,html:not(.motion) .hcopy .lede,html:not(.motion) .chips,html:not(.motion) .dive,html:not(.motion) .rv,html:not(.motion) .ph{opacity:1;transform:none;filter:none}}
+@media(min-width:700px){.sec{padding:120px 40px}.rail{padding-inline:40px;margin:0 -40px}.hcopy{padding:0 40px 60px}}
+</style></head>
+<body>
+
+<!-- icon sprite: one delicate line-and-gradient style -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="ln" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fdc2c9"/><stop offset=".5" stop-color="#c6b4f6"/><stop offset="1" stop-color="#8fe6df"/></linearGradient>
+    <linearGradient id="lnd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#b44a8b"/><stop offset=".5" stop-color="#7458c9"/><stop offset="1" stop-color="#127a80"/></linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fcf0b9"/><stop offset="1" stop-color="#e9c27a"/></linearGradient>
+    <linearGradient id="shellg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffe3ea"/><stop offset=".35" stop-color="#e3d6ff"/><stop offset=".7" stop-color="#c9f3ec"/><stop offset="1" stop-color="#fff2c9"/></linearGradient>
+    <radialGradient id="pearlg" cx=".35" cy=".3" r=".75"><stop offset="0" stop-color="#fff"/><stop offset=".45" stop-color="#ffe6ec"/><stop offset=".8" stop-color="#d8ccff"/><stop offset="1" stop-color="#a9e8e2"/></radialGradient>
+  </defs>
+  <symbol id="i-pearl" viewBox="0 0 32 32"><circle cx="16" cy="16" r="10" fill="url(#pearlg)" stroke="url(#gold)" stroke-width="1"/><circle cx="12.5" cy="12" r="2.6" fill="#fff" opacity=".9"/></symbol>
+  <symbol id="i-shell" viewBox="0 0 32 32" fill="none" stroke="url(#ln)" stroke-width="1.4" stroke-linecap="round"><path d="M16 27 5 20C4 12 9 5 16 5s12 7 11 15z"/><path d="M16 27V6M16 27 9 8M16 27 23 8M16 27 5.5 14M16 27l10.5-13"/></symbol>
+  <symbol id="i-star" viewBox="0 0 32 32" fill="none" stroke="url(#ln)" stroke-width="1.4" stroke-linejoin="round"><path d="M16 3l3.2 8.6 9.1.4-7.1 5.7 2.5 8.8L16 21.4l-7.7 5.1 2.5-8.8-7.1-5.7 9.1-.4z"/></symbol>
+  <symbol id="i-star-d" viewBox="0 0 32 32" fill="none" stroke="url(#lnd)" stroke-width="1.5" stroke-linejoin="round"><path d="M16 3l3.2 8.6 9.1.4-7.1 5.7 2.5 8.8L16 21.4l-7.7 5.1 2.5-8.8-7.1-5.7 9.1-.4z"/></symbol>
+  <symbol id="i-compass" viewBox="0 0 32 32" fill="none" stroke="url(#ln)" stroke-width="1.4"><circle cx="16" cy="16" r="12"/><path d="M16 7l3 9-3 9-3-9z" fill="url(#ln)" fill-opacity=".25"/></symbol>
+  <symbol id="i-wave" viewBox="0 0 32 32" fill="none" stroke="url(#ln)" stroke-width="1.4" stroke-linecap="round"><path d="M3 13c3-3 5-3 8 0s5 3 8 0 5-3 8 0M3 20c3-3 5-3 8 0s5 3 8 0 5-3 8 0"/></symbol>
+  <symbol id="i-wave-d" viewBox="0 0 32 32" fill="none" stroke="url(#lnd)" stroke-width="1.5" stroke-linecap="round"><path d="M3 13c3-3 5-3 8 0s5 3 8 0 5-3 8 0M3 20c3-3 5-3 8 0s5 3 8 0 5-3 8 0"/></symbol>
+  <symbol id="i-shell-d" viewBox="0 0 32 32" fill="none" stroke="url(#lnd)" stroke-width="1.5" stroke-linecap="round"><path d="M16 27 5 20C4 12 9 5 16 5s12 7 11 15z"/><path d="M16 27V6M16 27 9 8M16 27 23 8M16 27 5.5 14M16 27l10.5-13"/></symbol>
+  <symbol id="i-compass-d" viewBox="0 0 32 32" fill="none" stroke="url(#lnd)" stroke-width="1.5"><circle cx="16" cy="16" r="12"/><path d="M16 7l3 9-3 9-3-9z"/></symbol>
+</svg>
+
+<div class="bg"></div><div class="bg2"></div><div class="caus"></div>
+<div class="floaters" id="floaters"></div>
+
+<header class="top">
+  <div class="brand">✦ Spiritual Business Skool · Amanda Fielding-Smith</div>
+  <span class="pill" aria-live="polite"><svg width="14" height="14"><use href="#i-pearl"/></svg><b id="pearlCount">0</b>&nbsp;pearls</span>
+  <button class="pill calmbtn" id="calm" aria-pressed="false" title="Turn animation down">Calm water</button>
+</header>
+
+<nav class="gauge" aria-hidden="true" id="gauge"><i></i><s></s><ol id="gaugeLabels"></ol></nav>
+
+<!-- 0 · SURFACE -->
+<section class="hero" id="surface" data-depth="Surface">
+  <div class="sky"></div>
+  <div class="sun"></div>
+  <div class="sea">
+    <div class="glint"></div>
+    <svg class="waves" viewBox="0 0 1440 46" preserveAspectRatio="none" aria-hidden="true"><path d="M0 24C120 8 240 8 360 24s240 16 360 0 240-16 360 0 240 16 360 0V46H0z" fill="#d9a3cc" opacity=".55"/></svg>
+    <svg class="waves w2" viewBox="0 0 1440 46" preserveAspectRatio="none" aria-hidden="true"><path d="M0 22C90 34 180 34 270 22S450 10 540 22s180 12 270 0 180-12 270 0 180 12 270 0 90-6 90-6V46H0z" fill="#8fc9d9" opacity=".6"/></svg>
+  </div>
+  <div class="hcopy">
+    <div class="lab" style="color:#fff">Depth 00 · Surface · You commented COACH</div>
+    <h1 style="margin-top:12px"><span class="w" style="--i:0">Before</span> <span class="w" style="--i:1">you</span> <span class="w" style="--i:2">hire</span> <span class="w" style="--i:3">another</span><em class="w" style="--i:4">Coach</em></h1>
+    <p class="lede">Burned before? Read this first. Four minutes, a little sass, and a plan you keep.</p>
+    <div class="chips"><span class="pill">4 min</span><span class="pill">6 shells to open</span><span class="pill">1 personal reading</span></div>
+    <a class="dive" href="#shallows"><span></span>Dive in</a>
+  </div>
+</section>
+
+<!-- 1 · SHALLOWS -->
+<section class="sec" id="shallows" data-depth="Shallows">
+  <div class="head rv"><div class="badge">1</div><div class="lab">The question I get over and over</div></div>
+  <p class="quote rv" style="--i:1"><span class="ph" style="--i:0">“I invested a lot of money </span><span class="ph" style="--i:1">only to be put into a box </span><span class="ph" style="--i:2">and told to play small.”</span></p>
+  <div class="cite rv" style="--i:2">A message that lands in my DMs every week</div>
+  <p class="after rv" style="--i:3">Let's make sure that never happens to you again.</p>
+</section>
+
+<svg class="wave" viewBox="0 0 1440 46" preserveAspectRatio="none" aria-hidden="true"><path d="M0 23c160-20 320-20 480 0s320 20 480 0 320-20 480 0" fill="none" stroke="url(#ln)" stroke-width="1.2" opacity=".6"/></svg>
+
+<!-- 2 · REEF -->
+<section class="sec" id="reef" data-depth="Reef">
+  <div class="head rv"><div class="badge">2</div><div class="lab">Depth 02 · The reef</div></div>
+  <h2 class="rv" style="--i:1">A good coach is a<em>Mirror</em></h2>
+  <p class="sub rv" style="--i:2">Not a box. Four truths. Tap a card to flip it.</p>
+  <div class="rail rv" style="--i:3" id="flipRail" tabindex="0" aria-label="Truth cards"></div>
+  <div class="ctrl"><button class="arrow tap" data-rail="flipRail" data-dir="-1" aria-label="Previous card">‹</button><div class="count"><b id="flipCount">0</b> of 4 flipped</div><button class="arrow tap" data-rail="flipRail" data-dir="1" aria-label="Next card">›</button></div>
+  <div class="meter"><i id="flipMeter"></i></div>
+</section>
+
+<!-- 3 · SIGNATURE: THE COMPASS -->
+<section class="sig" id="current" data-depth="Current">
+  <div class="stick">
+    <div class="lab">Depth 03 · The current</div>
+    <svg class="compass" viewBox="0 0 400 400" role="img" aria-label="A compass whose needle spins past fifteen pearls, then locks onto one while a six-month ring fills">
+      <defs>
+        <radialGradient id="face" cx=".5" cy=".45" r=".6"><stop offset="0" stop-color="#16525c"/><stop offset="1" stop-color="#062830"/></radialGradient>
+      </defs>
+      <circle cx="200" cy="200" r="190" fill="url(#face)" stroke="url(#gold)" stroke-width="2"/>
+      <circle cx="200" cy="200" r="152" fill="none" stroke="rgba(255,255,255,.08)" stroke-width="14"/>
+      <circle id="season" cx="200" cy="200" r="152" fill="none" stroke="url(#ln)" stroke-width="14" stroke-linecap="round" stroke-dasharray="0 1000" transform="rotate(-90 200 200)"/>
+      <g id="months" font-family="DM Mono,monospace" font-size="11" fill="#effaf7" opacity=".6" text-anchor="middle"></g>
+      <g id="pearls"></g>
+      <path d="M200 95l14 105-14 105-14-105z" fill="none" stroke="url(#ln)" stroke-width="1.2" opacity=".45"/>
+      <path d="M95 200l105-14 105 14-105 14z" fill="none" stroke="url(#ln)" stroke-width="1.2" opacity=".45"/>
+      <g id="needle">
+        <path d="M200 70l11 130h-22z" fill="url(#gold)"/>
+        <path d="M200 330l11-130h-22z" fill="#c6b4f6" opacity=".55"/>
+      </g>
+      <circle cx="200" cy="200" r="13" fill="url(#pearlg)" stroke="url(#gold)" stroke-width="2"/>
+    </svg>
+    <div class="lines" aria-live="polite">
+      <p class="line on">Fifteen coaches.</p>
+      <p class="line">Fifteen directions. <b>Fifteen puzzles.</b></p>
+      <p class="line">None of the pieces fit.</p>
+      <p class="line">So pick <b>the one</b> you resonate with.</p>
+      <p class="line">Then stay a season: <b>3 to 6 months.</b></p>
+    </div>
+    <div class="readout"><span class="pill">Heading <b id="heading">lost</b></span><span class="pill">Season <b id="seasonTxt">0</b>/6 mo</span></div>
+  </div>
+</section>
+
+<!-- 4 · LAGOON: MY STORY (luminous) -->
+<svg class="wave" viewBox="0 0 1440 46" preserveAspectRatio="none" aria-hidden="true" style="margin-bottom:-1px"><path d="M0 46V24C180 4 360 4 540 22s360 20 540 2 270-16 360-6V46z" fill="#fff4f2"/></svg>
+<div class="lum" id="lagoon" data-depth="Lagoon">
+  <section class="sec">
+    <svg class="lighthouse" viewBox="0 0 120 200" aria-hidden="true" fill="none" stroke="url(#lnd)" stroke-width="2" stroke-linejoin="round">
+      <path d="M44 190l8-120h16l8 120z"/><path d="M50 70h20M48 100h24M46 130h28M44 160h32"/><path d="M50 70V52h20v18"/><path d="M46 52h28l-14-14z"/>
+      <path d="M70 58l46-16M70 62l46 4" stroke="url(#gold)" opacity=".8"/><path d="M50 58L4 42M50 62L4 66" stroke="url(#gold)" opacity=".8"/>
+      <path d="M10 190c14-8 26-8 40 0s26 8 40 0 20-6 28-2"/>
+    </svg>
+    <div class="head rv"><div class="badge">4</div><div class="lab">Depth 04 · My story</div></div>
+    <div class="big rv" style="--i:1">2 years</div>
+    <h2 class="rv" style="--i:2;margin-top:6px;font-size:clamp(22px,5.4vw,34px)">Of posting before it <em class="inl">worked</em></h2>
+    <div class="storyrows">
+      <div class="srow rv" style="--i:1"><svg><use href="#i-shell-d"/></svg><span>I paid for coaching and courses. A lot of them.</span></div>
+      <div class="srow rv" style="--i:2"><svg><use href="#i-wave-d"/></svg><span>Not every coach fit. Every one taught me something.</span></div>
+      <div class="srow rv" style="--i:3"><svg><use href="#i-star-d"/></svg><span>I'm always my coach's best client. I move fast.</span></div>
+      <div class="srow rv" style="--i:4"><svg><use href="#i-compass-d"/></svg><span>Same coach all year. She changed my business.</span></div>
+    </div>
+    <p class="pull holo rv">No magic coach. Just picking one, staying, and doing the work.</p>
+  </section>
+</div>
+<svg class="wave" viewBox="0 0 1440 46" preserveAspectRatio="none" aria-hidden="true" style="margin-top:-1px"><path d="M0 0V22C180 42 360 42 540 24s360-20 540-2 270 16 360 6V0z" fill="#fdf6ec"/></svg>
+
+<!-- 5 · DEEP: SHELLS -->
+<section class="sec" id="deep" data-depth="Deep">
+  <div class="head rv"><div class="badge">5</div><div class="lab">Depth 05 · The treasure hunt</div></div>
+  <h2 class="rv" style="--i:1">Which ones are<em>You?</em></h2>
+  <p class="sub rv" style="--i:2">Open a shell. If it stings, drop the pearl in your chest.</p>
+  <div class="rail rv" style="--i:3" id="shellRail" tabindex="0" aria-label="Shells"></div>
+  <div class="ctrl"><button class="arrow tap" data-rail="shellRail" data-dir="-1" aria-label="Previous shell">‹</button><div class="count"><b id="openCount">0</b> of 6 opened</div><button class="arrow tap" data-rail="shellRail" data-dir="1" aria-label="Next shell">›</button></div>
+  <div class="chest glass rv" id="chest">
+    <svg viewBox="0 0 58 50" aria-hidden="true" fill="none" stroke="url(#gold)" stroke-width="1.6" stroke-linejoin="round">
+      <path d="M5 22h48v23H5z" fill="rgba(233,194,122,.08)"/><path d="M5 22c0-12 10-18 24-18s24 6 24 18"/><path d="M5 30h48M27 26h4v8h-4z"/>
+    </svg>
+    <div class="ct"><b><span id="chestN">0</span> found</b><span class="small">Your pearls build your reading below.</span><div class="dots" id="chestDots"></div></div>
+  </div>
+</section>
+
+<!-- 6 · COACH CHECK -->
+<section class="sec" id="check" data-depth="Check">
+  <div class="head rv"><div class="badge">6</div><div class="lab">Depth 06 · The coach check</div></div>
+  <h2 class="rv" style="--i:1">Four questions,<em>Honest</em></h2>
+  <p class="sub rv" style="--i:2">Answer for the coach (or program) you're eyeing right now.</p>
+  <div class="qcard glass rv" style="--i:3;margin-top:22px" id="qcard"></div>
+</section>
+
+<!-- 7 · RESULT -->
+<section class="sec" id="result" data-depth="Reading">
+  <div class="head rv"><div class="badge">7</div><div class="lab">Depth 07 · Your reading</div></div>
+  <h2 class="rv" style="--i:1">Your coach<em>Compass</em></h2>
+  <div class="result holo rv" style="--i:2;margin-top:22px" id="resultBox" aria-live="polite"></div>
+</section>
+
+<!-- 8 · AUDIT -->
+<section class="sec" id="audit" data-depth="Map">
+  <div class="head rv"><div class="badge">8</div><div class="lab">Depth 08 · The treasure map</div></div>
+  <h2 class="rv" style="--i:1">Want a second pair of<em>Eyes?</em></h2>
+  <p class="sub rv" style="--i:2">The Strategy Audit. One hour, your #1 bottleneck, your next 3 steps.</p>
+  <div class="tabs rv" style="--i:3" role="tablist" id="tabs">
+    <button role="tab" id="tab0" aria-controls="panel" aria-selected="true">Before</button>
+    <button role="tab" id="tab1" aria-controls="panel" aria-selected="false">The hour</button>
+    <button role="tab" id="tab2" aria-controls="panel" aria-selected="false">After</button>
+    <button role="tab" id="tab3" aria-controls="panel" aria-selected="false">Sample</button>
+  </div>
+  <div class="panel glass rv" style="--i:4" role="tabpanel" id="panel" aria-live="polite"></div>
+  <div class="faq rv" id="faq">
+    <button aria-expanded="false" data-a="No. It's a paid working session. At the end I ask one question: do you want support with this? Yes and no are both fine.">Is it a sales call?</button>
+    <button aria-expanded="false" data-a="Established creators and experts: around 5,000+ followers across platforms, real client results and consistent revenue.">Who's it for?</button>
+    <button aria-expanded="false" data-a="You leave with your plan either way. Plenty of people take it and run.">Not ready for 1:1?</button>
+    <button aria-expanded="false" data-a="Then this is the safest way to see if we fit: one hour, a real plan, no commitment.">Burned before?</button>
+  </div>
+  <p class="ans glass" id="faqAns" aria-live="polite"></p>
+</section>
+
+<!-- 9 · CTA -->
+<section class="sec" id="cta" data-depth="Payoff">
+  <div class="head rv"><div class="badge">9</div><div class="lab">Depth 09 · Your next move</div></div>
+  <div class="cta holo rv" style="--i:1">
+    <p class="tailor" id="tailor">Let's find your #1 bottleneck before you spend on another coach.</p>
+    <a class="btn" href="https://cal.com/amanda-fielding-smith-ljdz7y/strategy-audit-open" target="_blank" rel="noopener">Apply for my Strategy Audit ✦</a>
+    <p class="note">Limited availability · for established creators and experts</p>
+    <a class="soft" href="https://www.skool.com/amanda/about" target="_blank" rel="noopener">Not there yet? Try Spiritual Business Skool free for 7 days →</a>
+    <p id="optin-hint" class="note" style="display:none;margin-top:24px">Want this in your inbox so it doesn't get buried?</p>
+    <form class="lead-optin" data-funnel="audit" data-page="before-you-hire" novalidate>
+      <label>First name<input name="first_name" autocomplete="given-name" required maxlength="60"></label>
+      <label>Email<input name="email" type="email" autocomplete="email" required maxlength="200"></label>
+      <label>Instagram (optional)<input name="instagram" placeholder="@yourhandle" maxlength="60"></label>
+      <label class="lo-consent"><input name="consent" type="checkbox" required><span>Yes, Amanda can email me. Unsubscribe any time.</span></label>
+      <input name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px">
+      <button class="btn" type="submit">Send it to me</button><p class="lo-msg" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+
+<footer class="foot"><svg><use href="#i-shell"/></svg>Made with love (and Claude) by Amanda. xoxo<br><span style="opacity:.75">Luna is a made-up example client.</span></footer>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const root=document.documentElement;
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+/* ---------- content ---------- */
+const TRUTHS=[
+  {t:'You are the expert',b:'Coaching starts there. Your business, your life, your call.',i:'i-compass'},
+  {t:"You're not drowning",b:"Nobody's coming to save you. You're a powerful goddess who's more than capable.",i:'i-wave'},
+  {t:'Buy their mistakes',b:'Skip the potholes they already hit. Take what works, leave the rest.',i:'i-star'},
+  {t:'One coach. 3 to 6 months.',b:'Fifteen coaches means fifteen puzzles. None of the pieces fit.',i:'i-shell'}
+];
+const SHELLS=[
+  {id:'box',name:'Put in a box',rule:'Hire a mirror, not a mold.',more:"If they don't speak your language, they'll hand you theirs.",close:'You were never meant to fit a box. You were meant to build your own.'},
+  {id:'small',name:'Told to play small',rule:'Hire someone who has what you want.',more:'Their ceiling quietly becomes yours.',close:'Playing small was their limit, never yours.'},
+  {id:'hop',name:'Coach-hopping',rule:'One coach. One season.',more:'Give it 3 to 6 months before you judge it.',close:"Your next coach doesn't need to be new. They need to be the one you stay with."},
+  {id:'save',name:'Waiting to be saved',rule:"You're not drowning.",more:'Get clear on what you want. Then hire help to go faster.',close:"You're the expert here. A coach just helps you get there faster."},
+  {id:'stretch',name:'Stretched too thin',rule:'Pay what you can keep paying.',more:"If the price is why you'd quit, it's the wrong price for now.",close:'The right support fits your season, not just your dreams.'},
+  {id:'shelf',name:'Bought it, never used it',rule:"Be your coach's best client.",more:'Act fast. Take what works, leave the rest.',close:"The magic was never in the program. It's in what you do with it."}
+];
+const QS=[
+  {q:'Do they speak my language?',a:['Yes','Not really'],v:[1,0]},
+  {q:'Do they have something I want?',a:['Yes','Not really'],v:[1,0]},
+  {q:'Can I afford it without it becoming the reason I quit?',a:['Yes','Not really'],v:[1,0]},
+  {q:'Am I hoping they’ll save me?',a:["No, I'm ready to do the work",'Honestly, yes'],v:[1,0]}
+];
+const TABS=[
+  {t:'You apply. I do my homework.',d:'A short application and intake. I study your business, content and numbers before we meet.'},
+  {t:'One focused hour.',steps:['Where you are now','Your #1 bottleneck','Your next 3 steps for 90 days']},
+  {t:'Your plan, written up.',d:"With the replay. Yours to keep, whether we work together or not."},
+  {t:'Luna, tarot reader',d:'2,740 followers. Booked one week, empty the next. Her content got views but never showed the moment right before someone needs a reading.',steps:['Three conversion videos a week','One reading, one price','A keyword in every caption'],small:'Made-up example client.'}
+];
+
+/* ---------- state (kept across republishes) ---------- */
+let S={flip:[],open:[],picks:[],ans:[null,null,null,null],q:0,tab:0,calm:null};
+const hot=window.claude?.hot;
+const save=()=>{try{hot?.snapshot(()=>S)}catch(e){}try{localStorage.setItem('byhac',JSON.stringify(S))}catch(e){}};
+
+/* ---------- motion preference ---------- */
+const prefersCalm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const isCalm=()=>S.calm===null?prefersCalm:S.calm;
+function applyCalm(){const c=isCalm();root.classList.toggle('calm',c);root.classList.toggle('motion',!c);$('calm').setAttribute('aria-pressed',c);$('calm').textContent=c?'Calm water ✓':'Calm water'}
+$('calm').addEventListener('click',()=>{S.calm=!isCalm();applyCalm();save()});
+
+/* ---------- ambient bubbles ---------- */
+{const f=$('floaters');let h='';for(let i=0;i<16;i++){const s=6+Math.random()*22;h+=`<span class="bub" style="left:${Math.random()*100}%;width:${s}px;height:${s}px;animation-duration:${14+Math.random()*18}s;animation-delay:-${Math.random()*20}s;opacity:${.35+Math.random()*.5}"></span>`}f.innerHTML=h}
+
+/* ---------- bursts, ripples, trail ---------- */
+function burst(x,y,n=10){if(isCalm())return;for(let i=0;i<n;i++){const b=document.createElement('span'),s=5+Math.random()*12,a=Math.random()*Math.PI*2,d=30+Math.random()*60;
+  b.className='pop';b.style.cssText=`left:${x-s/2}px;top:${y-s/2}px;width:${s}px;height:${s}px;--x:${Math.cos(a)*d}px;--y:${Math.sin(a)*d-30}px`;document.body.appendChild(b);setTimeout(()=>b.remove(),950)}}
+document.addEventListener('pointerdown',e=>{const t=e.target.closest('.btn,.arrow,.tabs button,.faq button');if(!t||isCalm())return;
+  const r=t.getBoundingClientRect(),s=Math.max(r.width,r.height)*2,k=document.createElement('span');k.className='rip';k.style.cssText=`width:${s}px;height:${s}px;left:${e.clientX-r.left-s/2}px;top:${e.clientY-r.top-s/2}px`;
+  if(getComputedStyle(t).position==='static')t.style.position='relative';t.style.overflow='hidden';t.appendChild(k);setTimeout(()=>k.remove(),700)});
+if(matchMedia('(pointer:fine)').matches){let last=0;addEventListener('pointermove',e=>{const n=performance.now();if(n-last<70||isCalm())return;last=n;
+  const b=document.createElement('span'),s=4+Math.random()*7;b.className='trail';b.style.cssText=`left:${e.clientX-s/2}px;top:${e.clientY-s/2}px;width:${s}px;height:${s}px`;document.body.appendChild(b);setTimeout(()=>b.remove(),1400)})}
+
+/* ---------- reveals ---------- */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15,rootMargin:'0px 0px -8% 0px'});
+document.querySelectorAll('.sec,.rv').forEach(el=>io.observe(el));
+
+/* ---------- carousels ---------- */
+function slide(id,dir){const r=$(id),k=r.children[0];if(!k)return;r.scrollBy({left:dir*(k.getBoundingClientRect().width+14),behavior:isCalm()?'auto':'smooth'})}
+document.querySelectorAll('[data-rail]').forEach(b=>b.addEventListener('click',()=>slide(b.dataset.rail,+b.dataset.dir)));
+['flipRail','shellRail'].forEach(id=>$(id).addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();slide(id,1)}if(e.key==='ArrowLeft'){e.preventDefault();slide(id,-1)}}));
+
+/* ---------- flip cards ---------- */
+$('flipRail').innerHTML=TRUTHS.map((c,i)=>`<button class="flip" data-i="${i}" aria-pressed="false"><div class="in3">
+  <div class="face front glass"><div style="display:flex;justify-content:space-between;align-items:center"><span class="n">${i+1}</span><svg><use href="#${c.i}"/></svg></div><div class="t">${c.t}</div><div class="hint">Tap to flip ↻</div></div>
+  <div class="face back holo"><div class="hint">Truth ${i+1} of 4</div><div class="t">${c.b}</div><svg><use href="#${c.i}-d"/></svg></div></div></button>`).join('');
+function drawFlips(){document.querySelectorAll('.flip').forEach(f=>{const on=S.flip.includes(+f.dataset.i);f.classList.toggle('on',on);f.setAttribute('aria-pressed',on)});
+  $('flipCount').textContent=S.flip.length;$('flipMeter').style.width=S.flip.length/4*100+'%'}
+$('flipRail').addEventListener('click',e=>{const f=e.target.closest('.flip');if(!f)return;const i=+f.dataset.i;
+  S.flip=S.flip.includes(i)?S.flip.filter(x=>x!==i):[...S.flip,i];drawFlips();save();if(S.flip.includes(i))burst(e.clientX,e.clientY,6)});
+
+/* ---------- shells ---------- */
+const shellSVG=`<svg class="sh" viewBox="0 0 120 100" aria-hidden="true">
+  <path d="M14 60Q60 100 106 60Q60 76 14 60z" fill="url(#shellg)" stroke="url(#gold)" stroke-width="1.2"/>
+  <circle class="pearlb" cx="60" cy="58" r="12" fill="url(#pearlg)" stroke="url(#gold)" stroke-width="1"/>
+  <g class="lid"><path d="M60 64L13 58C10 30 33 8 60 8s50 22 47 50z" fill="url(#shellg)" stroke="url(#gold)" stroke-width="1.2"/>
+  <path d="M60 64V9M60 64L36 13M60 64L84 13M60 64L19 32M60 64L101 32M60 64L13 50M60 64L107 50" stroke="#b9a3e6" stroke-width="1" opacity=".7"/></g></svg>`;
+$('shellRail').innerHTML=SHELLS.map((s,i)=>`<div class="shell glass" data-i="${i}" role="button" tabindex="0" aria-expanded="false" aria-label="Shell: ${esc(s.name)}">
+  ${shellSVG}<div class="nm">${esc(s.name)}</div><div class="rule">${esc(s.rule)}</div><div class="more">${esc(s.more)}</div>
+  <span class="hint closedhint">Tap to open</span><button class="btn ghost me" data-id="${s.id}" aria-pressed="false">This one's me ✦</button></div>`).join('');
+$('chestDots').innerHTML=SHELLS.map(()=>'<i></i>').join('');
+function drawShells(){document.querySelectorAll('.shell').forEach(el=>{const i=+el.dataset.i,o=S.open.includes(i);el.classList.toggle('open',o);el.setAttribute('aria-expanded',o);
+    const b=el.querySelector('.me'),p=S.picks.includes(SHELLS[i].id);b.setAttribute('aria-pressed',p);b.textContent=p?'In my chest ✓':"This one's me ✦"});
+  $('openCount').textContent=S.open.length;$('chestN').textContent=S.picks.length;$('pearlCount').textContent=S.picks.length;
+  [...$('chestDots').children].forEach((d,i)=>d.classList.toggle('f',i<S.picks.length))}
+function flyTo(from){if(isCalm())return;const a=from.getBoundingClientRect(),c=$('chest').querySelector('svg').getBoundingClientRect(),p=document.createElement('span');
+  p.className='fly';p.style.left=a.left+a.width/2-9+'px';p.style.top=a.top-9+'px';document.body.appendChild(p);
+  requestAnimationFrame(()=>requestAnimationFrame(()=>{p.style.transform=`translate(${c.left+c.width/2-(a.left+a.width/2)}px,${c.top+c.height/2-a.top}px) scale(.7)`;p.style.opacity='0'}));
+  setTimeout(()=>{p.remove();const ch=$('chest');ch.classList.remove('pulse');void ch.offsetWidth;ch.classList.add('pulse');const r=ch.querySelector('svg').getBoundingClientRect();burst(r.left+r.width/2,r.top+r.height/2,8)},850)}
+function shellTap(e){const me=e.target.closest('.me');const sh=e.target.closest('.shell');if(!sh)return;const i=+sh.dataset.i;
+  if(me){e.stopPropagation();const id=me.dataset.id;if(S.picks.includes(id))S.picks=S.picks.filter(x=>x!==id);else{S.picks=[...S.picks,id];flyTo(me)}drawShells();drawResult();save();return}
+  if(!S.open.includes(i)){S.open=[...S.open,i];const r=sh.querySelector('svg').getBoundingClientRect();burst(r.left+r.width/2,r.top+r.height/2,9);drawShells();save()}}
+$('shellRail').addEventListener('click',shellTap);
+$('shellRail').addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.classList.contains('shell')){e.preventDefault();shellTap(e)}});
+
+/* ---------- coach check ---------- */
+function drawQ(){const box=$('qcard'),done=S.ans.every(a=>a!==null);
+  const dots=`<div class="qdots">${S.ans.map(a=>`<i class="${a!==null?'f':''}"></i>`).join('')}</div>`;
+  if(S.q>=4&&done){box.innerHTML=`<div class="qtop"><span class="lab">All 4 answered</span>${dots}</div><p class="qtext">Your reading is ready.</p>
+    <div class="qbtns"><a class="btn" href="#result">See my compass ↓</a><button class="btn ghost" id="redo">Answer again</button></div>`;
+    $('redo').onclick=()=>{S.q=0;S.ans=[null,null,null,null];drawQ();drawResult();save()};return}
+  const q=QS[S.q];box.innerHTML=`<div class="qtop"><span class="lab">Question ${S.q+1} of 4</span>${dots}</div><p class="qtext">${q.q}</p>
+    <div class="qbtns">${q.a.map((a,k)=>`<button class="btn ${S.ans[S.q]===q.v[k]?'':'ghost'}" data-v="${q.v[k]}">${a}</button>`).join('')}</div>
+    ${S.q>0?'<button class="back" id="qback">← Back</button>':''}`;
+  box.querySelectorAll('[data-v]').forEach(b=>b.onclick=e=>{S.ans[S.q]=+b.dataset.v;burst(e.clientX,e.clientY,7);S.q++;drawQ();drawResult();save()});
+  if($('qback'))$('qback').onclick=()=>{S.q--;drawQ();save()}}
+
+/* ---------- result + tailored CTA ---------- */
+function verdict(){if(!S.ans.every(a=>a!==null))return null;const s=S.ans.reduce((t,x)=>t+x,0);
+  if(S.ans[3]===0)return{s,h:'Pause first',t:"A coach can't save you, and the ones who promise to are the box. Get clear on what you want, then hire someone who has it."};
+  if(s===4)return{s,h:'Strong fit',t:'Commit for 3 to 6 months. Take what works, leave the rest, and move fast.'};
+  return{s,h:'Not yet',t:"If they don't speak your language or don't have what you want, they'll put you in a box. Keep looking."}}
+function drawResult(){const v=verdict(),picks=S.picks.map(id=>SHELLS.find(s=>s.id===id)).filter(Boolean),top=picks.slice(0,3);let h='';
+  h+=v?`<div class="score"><span class="big">${v.s}/4</span><div><div class="verdict">${v.h}</div></div></div><p class="vtext">${v.t}</p>`
+       :`<p class="empty">Answer <a href="#check">the 4-question coach check</a> to get your score.</p>`;
+  h+=top.length?`<div style="margin-top:20px">${top.map(s=>`<div class="rrow"><svg><use href="#i-pearl"/></svg><div><b>${esc(s.name)}</b><span>${esc(s.rule)}</span></div></div>`).join('')}</div>
+     <p class="close">${esc(top[0].close)}</p>`
+     :`<p class="empty" style="margin-top:16px">Open <a href="#deep">the shells</a> and keep the pearls that sting. Your rules show up here.</p>`;
+  $('resultBox').innerHTML=h;
+  const names=picks.map(s=>`<b>${esc(s.name.toLowerCase())}</b>`);let line;
+  if(names.length===1)line=`You flagged ${names[0]}. Let's fix that first, inside your actual business.`;
+  else if(names.length===2)line=`You flagged ${names[0]} and ${names[1]}. Let's fix those first, inside your actual business.`;
+  else if(names.length>2)line=`You flagged ${names[0]}, ${names[1]} and ${names.length-2} more. Let's fix the biggest one first, with your real numbers.`;
+  else if(v&&v.s<4)line=`Your coach check came back <b>${v.h.toLowerCase()}</b>. Let's get you clear before you spend on anyone.`;
+  else line="Let's find your #1 bottleneck before you spend on another coach.";
+  $('tailor').innerHTML=line}
+
+/* ---------- audit tabs + FAQ ---------- */
+function drawTab(){[...$('tabs').children].forEach((b,i)=>b.setAttribute('aria-selected',i===S.tab));const t=TABS[S.tab];
+  $('panel').setAttribute('aria-labelledby','tab'+S.tab);
+  $('panel').innerHTML=`<p class="pt">${t.t}</p>${t.d?`<p class="pd">${t.d}</p>`:''}${t.steps?`<div class="steps3">${t.steps.map((s,i)=>`<div><i>${i+1}</i>${s}</div>`).join('')}</div>`:''}${t.small?`<p class="small" style="margin-top:12px">${t.small}</p>`:''}`}
+[...$('tabs').children].forEach((b,i)=>b.addEventListener('click',()=>{S.tab=i;drawTab();save()}));
+$('tabs').addEventListener('keydown',e=>{if(e.key!=='ArrowRight'&&e.key!=='ArrowLeft')return;S.tab=(S.tab+(e.key==='ArrowRight'?1:3))%4;drawTab();$('tab'+S.tab).focus();save()});
+$('faq').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const on=b.getAttribute('aria-expanded')==='true';
+  $('faq').querySelectorAll('button').forEach(x=>x.setAttribute('aria-expanded','false'));
+  if(!on){b.setAttribute('aria-expanded','true');$('faqAns').textContent=b.dataset.a}else $('faqAns').textContent=''});
+
+/* ---------- compass (signature) ---------- */
+const CX=200,CY=200,R=176,N=15,WIN=1;
+$('pearls').innerHTML=Array.from({length:N},(_,i)=>{const a=i*360/N*Math.PI/180;return `<circle class="pr" data-i="${i}" cx="${(CX+R*Math.sin(a)).toFixed(1)}" cy="${(CY-R*Math.cos(a)).toFixed(1)}" r="9" fill="url(#pearlg)" stroke="url(#gold)" stroke-width="1"/>`}).join('');
+$('months').innerHTML=Array.from({length:6},(_,i)=>{const a=(i+.5)*60*Math.PI/180;return `<text x="${(CX+126*Math.sin(a)).toFixed(1)}" y="${(CY-126*Math.cos(a)+4).toFixed(1)}">M${i+1}</text>`}).join('');
+const pearlEls=[...document.querySelectorAll('.pr')],lineEls=[...document.querySelectorAll('.line')],CIRC=2*Math.PI*152;
+const target=WIN*360/N;const chaos=p=>p*1500+Math.sin(p*29)*70;const A0=chaos(.5);const T=target+360*Math.ceil((A0-target)/360);
+const ease=t=>1-Math.pow(1-t,3);
+let lastLine=-1;
+function compass(p){let a,locked=false;
+  if(p<.5)a=chaos(p);else{const t=Math.min(1,(p-.5)/.16);a=A0+(T-A0)*ease(t);locked=t>=1}
+  $('needle').setAttribute('transform',`rotate(${a.toFixed(2)} 200 200)`);
+  const am=((a%360)+360)%360;
+  pearlEls.forEach((el,i)=>{const pa=i*360/N,d=Math.min(Math.abs(am-pa),360-Math.abs(am-pa));
+    el.classList.toggle('win',locked&&i===WIN);el.classList.toggle('dim',locked&&i!==WIN);el.classList.toggle('lit',!locked&&d<16)});
+  const s=Math.max(0,Math.min(1,(p-.7)/.26));$('season').setAttribute('stroke-dasharray',`${(s*CIRC).toFixed(1)} ${CIRC}`);
+  $('seasonTxt').textContent=Math.round(s*6);$('heading').textContent=locked?'locked ✦':p<.12?'drifting':'lost';
+  const li=p<.16?0:p<.34?1:p<.52?2:p<.72?3:4;if(li!==lastLine){lineEls.forEach((l,i)=>l.classList.toggle('on',i===li));lastLine=li}}
+
+/* ---------- depth gauge + ocean shift ---------- */
+const depthSecs=[...document.querySelectorAll('[data-depth]')];
+$('gaugeLabels').innerHTML=depthSecs.map(s=>`<li>${s.dataset.depth}</li>`).join('');
+const gl=[...$('gaugeLabels').children];
+function placeLabels(){const H=document.documentElement.scrollHeight-innerHeight;depthSecs.forEach((s,i)=>{gl[i].style.top=Math.min(100,Math.max(0,(s.offsetTop)/H*100))+'%'})}
+let ticking=false;
+function onScroll(){ticking=false;const H=document.documentElement.scrollHeight-innerHeight,p=H>0?Math.min(1,Math.max(0,scrollY/H)):0;
+  $('gauge').style.setProperty('--p',p);root.style.setProperty('--d',Math.min(1,p*1.25).toFixed(3));
+  const mid=scrollY+innerHeight*.4;let cur=0;depthSecs.forEach((s,i)=>{if(s.offsetTop<=mid)cur=i});gl.forEach((l,i)=>l.classList.toggle('on',i===cur));
+  const sig=$('current'),r=sig.getBoundingClientRect(),sp=Math.min(1,Math.max(0,-r.top/(r.height-innerHeight)));compass(sp)}
+addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(onScroll)}},{passive:true});
+addEventListener('resize',()=>{placeLabels();onScroll()});
+
+/* ---------- boot ---------- */
+function start(d){
+  let saved=d&&Object.keys(d).length?d:null;
+  if(!saved){try{saved=JSON.parse(localStorage.getItem('byhac')||'null')}catch(e){}}
+  if(saved)S={...S,...saved,ans:Array.isArray(saved.ans)&&saved.ans.length===4?saved.ans:S.ans};
+  applyCalm();drawFlips();drawShells();drawQ();drawResult();drawTab();placeLabels();onScroll();setTimeout(placeLabels,800);
+}
+hot?.ready?hot.ready(start):start(hot?.data??{});
+
+/* ---------- lead opt-in (only on the GitHub Pages copy) ---------- */
+document.querySelectorAll('form.lead-optin').forEach(f=>{
+  if(location.hostname!=='aefieldi.github.io')return;f.classList.add('on');
+  const hint=$('optin-hint');if(hint)hint.style.display='block';
+  f.addEventListener('submit',async e=>{e.preventDefault();
+    const msg=f.querySelector('.lo-msg'),btn=f.querySelector('button');const name=f.first_name.value.trim(),email=f.email.value.trim();
+    if(!name||!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){msg.textContent='Add your first name and a real email.';return}
+    if(!f.consent.checked){msg.textContent='Tick the box so I can email it to you.';return}
+    btn.disabled=true;msg.textContent='Sending...';
+    try{const r=await fetch('https://dzevfnonycfvczinicdk.supabase.co/functions/v1/lead-optin',{method:'POST',headers:{'Content-Type':'application/json'},
+      body:JSON.stringify({first_name:name,email:email,instagram:f.instagram.value.trim(),funnel:f.dataset.funnel,page:f.dataset.page,consent:true,consent_text:f.querySelector('.lo-consent span').textContent.trim(),website:f.website.value})});
+      const dd=await r.json().catch(()=>({}));
+      if(r.ok&&dd.ok){f.reset();msg.textContent="You're in. Check your inbox (and promotions) in the next day or two."}else msg.textContent=dd.error||'That did not go through. Try again in a minute.'
+    }catch(err){msg.textContent='That did not go through. Try again in a minute.'}
+    btn.disabled=false});
+});
+}
+</script>
+</body></html>

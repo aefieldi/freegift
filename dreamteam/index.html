@@ -224,6 +224,19 @@ footer{padding:30px 0;text-align:center;font-size:13px;color:var(--ink2)}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
+<style id="blocks-css">
+/* each section is its own rounded block that stacks over the one before */
+section.sec{position:relative;border-radius:48px 48px 0 0;margin-top:-48px;box-shadow:0 -14px 34px rgba(14,60,78,.13)}
+#question{background:linear-gradient(180deg,#f8d3e4,#fbe3ee)!important}
+#answer{background:linear-gradient(180deg,#dbe9ff,#eef4ff)!important}
+#team{background:#fff!important}
+#builder{background:linear-gradient(180deg,#c9eef0,#e2f6f7)!important}
+#result{background:linear-gradient(180deg,#f8d3e4,#fdeaf3)!important}
+#steal{background:linear-gradient(180deg,#e6dcfb,#f3eefe)!important}
+section.sec::before{content:"";position:absolute;top:0;left:50%;transform:translateX(-50%);width:64px;height:5px;margin-top:14px;border-radius:9px;background:linear-gradient(95deg,#7b5ce6,#6a8fe0 50%,#5ec2bc);opacity:.75}
+@media(max-width:600px){section.sec{border-radius:30px 30px 0 0;margin-top:-30px}}
+section.sec:not(.story):not(.next) h2 em{background:linear-gradient(95deg,#c2447e,#7b5ce6 55%,#2f8f9a)!important;-webkit-background-clip:text!important;background-clip:text!important;color:transparent!important}
+</style>
 </head>
 <body>
 

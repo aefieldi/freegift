@@ -1,0 +1,859 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Rising Sign Business Decoder (Free Edition)</title>
+<meta name="claude:search" content="A free interactive astrology tool for spiritual entrepreneurs. Pick your rising sign on a glowing zodiac wheel, see the signs on your 2nd, 6th, 10th and 11th houses with a business survival rule for each, rate them and get the one house to build your marketing around first. Opal underwater design with pearls and light rays. Also called a rising sign business reading or whole-sign house decoder.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --pearl:#FFF9F5;--lav:#E6E6FA;--lilac:#E8D5F2;--sea:#89CFF0;--ice:#D5E8F7;--soft:#C8B5E8;--violet:#8B5CF6;
+  --d1:#04222a;--d2:#062e36;--d3:#0f4a5e;--champ:#F1DBA6;--gold:#D9AE5C;--goldink:#8a6526;
+  --ink:#0b2f3a;--ink2:#3e5a66;--glass:rgba(255,255,255,.55);--edge:rgba(255,255,255,.85);
+  --serif:'Playfair Display',Georgia,serif;--sans:'Poppins',system-ui,sans-serif;
+  --r:22px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--sans);color:var(--ink);background:var(--pearl);line-height:1.6;overflow-x:hidden;font-size:16px}
+body::before{content:"";position:fixed;inset:-20%;z-index:-2;
+  background:radial-gradient(40% 35% at 15% 20%,rgba(137,207,240,.45),transparent 70%),
+  radial-gradient(35% 30% at 85% 15%,rgba(232,213,242,.8),transparent 70%),
+  radial-gradient(45% 40% at 70% 80%,rgba(200,181,232,.45),transparent 70%),
+  radial-gradient(40% 35% at 20% 85%,rgba(241,219,166,.35),transparent 70%),var(--pearl);
+  animation:drift 28s ease-in-out infinite alternate}
+@keyframes drift{to{transform:translate3d(4%,-3%,0) rotate(4deg)}}
+a{color:inherit}
+h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.12;margin:0;letter-spacing:-.01em}
+h1{font-size:clamp(2.3rem,6.2vw,4.1rem)}
+h2{font-size:clamp(1.8rem,4.6vw,2.9rem)}
+h3{font-size:1.35rem}
+p{margin:0}
+.shim{font-style:italic;background:linear-gradient(90deg,#8B5CF6,#3fa9d6,#c86fb0,#b98a3a,#8B5CF6);background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shim 9s linear infinite}
+.dark .shim{background-image:linear-gradient(90deg,#E8D5F2,#89CFF0,#F1DBA6,#C8B5E8,#E8D5F2)}
+@keyframes shim{to{background-position:300% 0}}
+.kicker{font-family:var(--serif);font-style:italic;color:var(--violet);font-size:1.05rem;margin-bottom:.6rem;display:block}
+.dark .kicker{color:var(--champ)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+section{position:relative;padding:84px 0}
+.dark{background:linear-gradient(170deg,var(--d1),var(--d2) 55%,var(--d3));color:#eef6f7}
+.dark p{color:#d4e6ea}
+.wave{display:block;width:100%;height:60px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:12px 24px;border-radius:999px;border:0;font:600 1rem var(--sans);cursor:pointer;text-decoration:none;transition:transform .25s cubic-bezier(.34,1.56,.64,1),box-shadow .25s}
+.btn:active{transform:scale(.96)}
+.btn-main{color:#fff;background:linear-gradient(110deg,#7c4de8,#5aa9d8 55%,#5cc5b8);box-shadow:0 10px 30px -8px rgba(124,77,232,.55)}
+.btn-main:hover{transform:translateY(-2px);box-shadow:0 14px 34px -8px rgba(124,77,232,.7)}
+.btn-ghost{color:var(--ink);background:var(--glass);border:1px solid var(--edge);backdrop-filter:blur(10px)}
+.dark .btn-ghost{color:#fff;background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.25)}
+.btn-sm{min-height:44px;padding:8px 18px;font-size:.92rem}
+:focus-visible{outline:3px solid var(--violet);outline-offset:3px;border-radius:8px}
+.dark :focus-visible{outline-color:var(--champ)}
+.glass{background:var(--glass);border:1px solid var(--edge);border-radius:var(--r);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 20px 50px -30px rgba(15,74,94,.45),inset 0 1px 0 rgba(255,255,255,.9);position:relative}
+.glass::after{content:"";position:absolute;inset:-1px;border-radius:inherit;padding:1px;pointer-events:none;background:linear-gradient(130deg,rgba(137,207,240,.8),rgba(232,213,242,.9),rgba(241,219,166,.8),rgba(200,181,232,.8));-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude}
+.dark .glass{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.14);box-shadow:0 20px 60px -30px rgba(0,0,0,.6)}
+
+/* top bar */
+.bar{position:sticky;top:0;z-index:50;background:rgba(255,249,245,.78);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid rgba(200,181,232,.4)}
+.bar-in{display:flex;align-items:center;gap:10px;height:56px}
+.brand{font-family:var(--serif);font-style:italic;font-size:1rem;white-space:nowrap;color:var(--ink)}
+.nav{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;flex:1;mask-image:linear-gradient(90deg,#000 88%,transparent)}
+.nav::-webkit-scrollbar{display:none}
+.nav a{white-space:nowrap;text-decoration:none;font-size:.85rem;padding:10px 12px;border-radius:999px;color:var(--ink2);min-height:44px;display:flex;align-items:center}
+.nav a.on{color:var(--ink);background:rgba(200,181,232,.4)}
+.counter{display:flex;align-items:center;gap:6px;font-size:.82rem;font-weight:600;white-space:nowrap;padding:6px 12px;border-radius:999px;background:#fff;border:1px solid var(--lilac)}
+.counter .pdot{width:12px;height:12px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff,#e8d5f2 45%,#9fd3ee)}
+.calm{border:0;background:none;font:500 .8rem var(--sans);color:var(--ink2);cursor:pointer;min-height:44px;padding:0 6px;white-space:nowrap}
+.prog{position:absolute;left:0;bottom:-1px;height:2px;width:0;background:linear-gradient(90deg,var(--violet),var(--sea),var(--gold))}
+@media(max-width:700px){.brand{display:none}.calm span{display:none}}
+
+/* bubbles + rays */
+.bubbles{position:fixed;inset:0;pointer-events:none;z-index:-1;overflow:hidden}
+.bubbles i{position:absolute;bottom:-40px;border-radius:50%;background:radial-gradient(circle at 30% 30%,rgba(255,255,255,.95),rgba(213,232,247,.35) 40%,rgba(200,181,232,.15) 70%);border:1px solid rgba(255,255,255,.6);animation:rise linear infinite}
+@keyframes rise{to{transform:translate3d(30px,-115vh,0)}}
+.rays{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.rays::before{content:"";position:absolute;top:-30%;left:20%;width:70%;height:150%;background:repeating-linear-gradient(100deg,transparent 0 60px,rgba(255,255,255,.35) 60px 90px,transparent 90px 170px);filter:blur(18px);transform:rotate(-8deg);animation:sway 14s ease-in-out infinite alternate;opacity:.7}
+.dark .rays::before{background:repeating-linear-gradient(100deg,transparent 0 60px,rgba(137,207,240,.08) 60px 90px,transparent 90px 170px)}
+@keyframes sway{to{transform:rotate(4deg) translateX(-6%)}}
+
+/* hero */
+.hero{padding:48px 0 40px}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center}
+.hero .promise{font-family:var(--serif);font-style:italic;color:var(--goldink);font-size:clamp(1.15rem,2.4vw,1.4rem);margin:18px 0 14px}
+.hero .lines p{color:var(--ink2);max-width:34em}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px;margin:24px 0 20px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font-size:.8rem;padding:7px 14px;border-radius:999px;background:rgba(255,255,255,.65);border:1px solid var(--lilac);color:var(--ink2)}
+.chip b{color:var(--violet);font-weight:600}
+.herowheel{position:relative}
+.herowheel svg{width:100%;height:auto;display:block;filter:drop-shadow(0 30px 50px rgba(4,34,42,.35))}
+.hz{cursor:pointer}
+.hz path{transition:fill .3s}
+.hz:hover path,.hz:focus path{fill:rgba(241,219,166,.28)}
+.hz:focus{outline:none}
+.hz:focus-visible text{text-decoration:underline}
+.nums{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:40px}
+.num{padding:20px;text-align:center}
+.num b{display:block;font-family:var(--serif);font-size:clamp(2.2rem,5vw,3.2rem);line-height:1;color:var(--ink)}
+.num span{font-size:.85rem;color:var(--ink2)}
+@media(max-width:860px){.hero-grid{grid-template-columns:1fr;gap:20px}.herowheel{max-width:460px;margin:0 auto;width:100%}}
+@media(max-width:560px){.nums{gap:8px}.num{padding:14px 6px}.num span{font-size:.75rem}}
+
+/* asked */
+.asked{text-align:center;padding:70px 0}
+.quote{font-family:var(--serif);font-style:italic;font-size:clamp(1.9rem,5.4vw,3.4rem);line-height:1.2;max-width:15em;margin:0 auto}
+.quote::before{content:"\201C";display:block;font-size:4rem;line-height:.6;color:var(--soft);margin-bottom:14px}
+.asked .sub{margin-top:18px;color:var(--ink2)}
+
+/* short answer: door + rooms */
+.answer-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:36px;align-items:center}
+.answer-grid p.lead{color:var(--ink2);margin-top:14px;max-width:28em}
+.house{padding:26px}
+.roof{height:0;border-left:50% solid transparent}
+.rooms{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:16px}
+.doorrow{display:flex;align-items:center;gap:14px;padding:14px 16px;border-radius:16px;background:linear-gradient(120deg,var(--d2),var(--d3));color:#fff}
+.doorico{width:38px;height:50px;border-radius:19px 19px 4px 4px;background:linear-gradient(180deg,var(--champ),var(--gold));box-shadow:0 0 22px rgba(241,219,166,.8);flex:none;position:relative}
+.doorico::after{content:"";position:absolute;right:8px;top:26px;width:5px;height:5px;border-radius:50%;background:var(--d1)}
+.doorrow small{display:block;color:var(--champ);font-family:var(--serif);font-style:italic;font-size:.9rem}
+.room{appearance:none;text-align:left;border:1px solid var(--lilac);background:rgba(255,255,255,.7);border-radius:16px;padding:14px;cursor:pointer;font:inherit;color:inherit;min-height:88px;transition:transform .3s cubic-bezier(.34,1.56,.64,1),background .3s,border-color .3s}
+.room:hover{transform:translateY(-2px)}
+.room .h{font-size:.75rem;color:var(--goldink);font-weight:600;letter-spacing:.02em}
+.room .t{font-family:var(--serif);font-size:1.15rem;display:block}
+.room .rv{display:block;max-height:0;overflow:hidden;opacity:0;font-size:.85rem;color:var(--ink2);transition:max-height .4s,opacity .4s,margin .4s}
+.room[aria-expanded=true]{background:#fff;border-color:var(--gold)}
+.room[aria-expanded=true] .rv{max-height:80px;opacity:1;margin-top:6px}
+.room .tap{font-size:.72rem;color:var(--violet)}
+.room[aria-expanded=true] .tap{display:none}
+@media(max-width:860px){.answer-grid{grid-template-columns:1fr}}
+
+/* story */
+.story{padding:90px 0 100px;overflow:hidden}
+.story-grid{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.bignum{font-family:var(--serif);font-style:italic;font-size:clamp(3.2rem,10vw,6.4rem);line-height:.95}
+.phr span{display:inline;opacity:0;transition:opacity .9s ease;}
+.phr.in span{opacity:1}
+.story .phr{font-family:var(--serif);font-size:clamp(1.4rem,3.4vw,2rem);line-height:1.35;color:#fff;margin-top:20px}
+.story .after{margin-top:22px;font-size:1.05rem}
+.flips{display:grid;gap:16px}
+.flip{perspective:1000px;cursor:pointer;min-height:150px;border:0;background:none;padding:0;font:inherit;color:inherit;text-align:left;width:100%}
+.flip-in{position:relative;width:100%;min-height:150px;transition:transform .8s cubic-bezier(.3,1.3,.5,1);transform-style:preserve-3d}
+.flip.on .flip-in{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:20px;padding:20px 22px;display:flex;flex-direction:column;justify-content:center}
+.face.front{background:rgba(255,255,255,.07);border:1px solid rgba(241,219,166,.35)}
+.face.back{transform:rotateY(180deg);background:linear-gradient(130deg,rgba(137,207,240,.18),rgba(200,181,232,.22),rgba(241,219,166,.18));border:1px solid rgba(241,219,166,.6)}
+.face small{font-family:var(--serif);font-style:italic;color:var(--champ);font-size:.95rem}
+.face b{font-family:var(--serif);font-size:1.45rem;font-weight:600;color:#fff;display:block;margin:4px 0}
+.face span{font-size:.92rem;color:#cfe3e8}
+.face .tapf{font-size:.75rem;color:var(--sea);margin-top:6px}
+.story a.lnk{color:var(--champ);text-underline-offset:4px}
+@media(max-width:860px){.story-grid{grid-template-columns:1fr}}
+
+/* decoder */
+.dec-head{text-align:center;max-width:40em;margin:0 auto 34px}
+.dec-head p{color:var(--ink2);margin-top:12px}
+.dec-grid{display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:start}
+.wheelbox{position:relative;border-radius:50%;}
+.wheelbox svg{width:100%;height:auto;display:block}
+.pearl{cursor:pointer}
+.pearl .pc{transition:r .3s}
+.pearl:hover .pc,.pearl:focus .pc{r:21}
+.pearl:focus{outline:none}
+.pearl:focus-visible .pring{stroke:#fff;stroke-width:3}
+.bh{transition:fill .6s,stroke .6s,filter .6s}
+.bh.lit{fill:rgba(241,219,166,.32);stroke:#F1DBA6;stroke-width:2.5;filter:url(#glow)}
+.signs{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:18px}
+.sbtn{min-height:48px;border-radius:14px;border:1px solid var(--lilac);background:rgba(255,255,255,.7);font:500 .82rem var(--sans);color:var(--ink);cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:6px 2px;transition:transform .25s cubic-bezier(.34,1.56,.64,1),background .25s}
+.sbtn .g{font-size:1.05rem;line-height:1;font-family:'Segoe UI Symbol','Apple Symbols',serif}
+.sbtn[aria-pressed=true]{background:linear-gradient(130deg,#efe4fb,#dff0fb);border-color:var(--violet);box-shadow:0 0 0 3px rgba(139,92,246,.18)}
+.sbtn:active{transform:scale(.94)}
+.find{font-size:.85rem;color:var(--ink2);margin-top:12px;text-align:center}
+.find a{color:var(--violet)}
+.panel{padding:24px}
+.style-line{font-family:var(--serif);font-style:italic;font-size:clamp(1.25rem,2.6vw,1.6rem);line-height:1.3}
+.locked{text-align:center;padding:40px 20px;color:var(--ink2)}
+.locked .lk{font-family:var(--serif);font-style:italic;font-size:1.3rem;color:var(--ink);display:block;margin-bottom:6px}
+.htabs{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:20px 0 16px}
+.htab{min-height:48px;border-radius:12px;border:1px solid var(--lilac);background:rgba(255,255,255,.6);cursor:pointer;font:500 .78rem var(--sans);color:var(--ink2);line-height:1.2;padding:4px}
+.htab b{display:block;font-family:var(--serif);font-size:1rem;color:var(--ink)}
+.htab[aria-selected=true]{background:#fff;border-color:var(--gold);color:var(--ink);box-shadow:0 6px 18px -10px rgba(138,101,38,.6)}
+.htab.done::after{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--gold);margin-left:4px;vertical-align:middle}
+.hcard{animation:cardIn .5s cubic-bezier(.3,1.2,.5,1)}
+@keyframes cardIn{from{opacity:0;transform:translateY(10px) scale(.98)}}
+.hc-top{display:flex;align-items:center;gap:14px}
+.hc-sign{width:62px;height:62px;border-radius:50%;flex:none;display:grid;place-items:center;font-size:1.6rem;background:radial-gradient(circle at 32% 28%,#fff,#efe4fb 40%,#bfe2f5 75%,#d8c3ee);box-shadow:0 0 0 2px #fff,0 0 24px rgba(137,207,240,.6);font-family:'Segoe UI Symbol','Apple Symbols',serif;color:var(--ink)}
+.hc-top small{font-family:var(--serif);font-style:italic;color:var(--goldink)}
+.hc-top h3{font-size:1.5rem}
+.hc-line{margin:14px 0 12px;font-size:1.02rem}
+.rule{border-left:3px solid var(--gold);padding:10px 14px;background:linear-gradient(90deg,rgba(241,219,166,.3),transparent);border-radius:0 12px 12px 0;font-size:.95rem}
+.rule b{font-family:var(--serif);font-style:italic;font-weight:600;color:var(--goldink);display:block;font-size:.9rem}
+.rate{margin-top:18px}
+.rate p{font-size:.9rem;font-weight:500}
+.rpearls{display:flex;gap:6px;margin-top:8px;align-items:center;flex-wrap:wrap}
+.rp{width:44px;height:44px;border-radius:50%;border:1px solid var(--lilac);background:#fff;cursor:pointer;font:600 .9rem var(--sans);color:var(--ink2);transition:transform .25s cubic-bezier(.34,1.56,.64,1),background .25s}
+.rp.on{background:radial-gradient(circle at 32% 28%,#fff,#e8d5f2 45%,#9fd3ee);color:var(--ink);border-color:#fff;box-shadow:0 0 14px rgba(139,92,246,.35)}
+.rp:active{transform:scale(.9)}
+.rlab{font-size:.75rem;color:var(--ink2);display:flex;justify-content:space-between;max-width:250px;margin-top:4px}
+.ign{display:flex;align-items:center;gap:10px;margin-top:16px;padding:10px 14px;border-radius:14px;border:1px dashed var(--soft);cursor:pointer;min-height:48px;font-size:.92rem}
+.ign input{width:22px;height:22px;accent-color:var(--violet)}
+.ign.on{border-style:solid;border-color:var(--violet);background:rgba(139,92,246,.07)}
+.hnav{display:flex;justify-content:space-between;margin-top:18px;gap:10px}
+.none-ign{font-size:.85rem;margin-top:10px;display:flex;align-items:center;gap:8px;min-height:44px;cursor:pointer;color:var(--ink2)}
+.none-ign input{width:20px;height:20px;accent-color:var(--violet)}
+@media(max-width:860px){.dec-grid{grid-template-columns:1fr}.wheelcol{max-width:480px;margin:0 auto;width:100%}}
+
+/* result */
+.result{padding:80px 0}
+.res-card{padding:28px;max-width:860px;margin:0 auto}
+.res-top{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;flex-wrap:wrap}
+.meter{display:flex;gap:6px;align-items:center}
+.meter i{width:16px;height:16px;border-radius:50%;background:#fff;border:1px solid var(--lilac);transition:all .4s}
+.meter i.on{background:radial-gradient(circle at 32% 28%,#fff,#e8d5f2 45%,#9fd3ee);border-color:#fff;box-shadow:0 0 10px rgba(139,92,246,.4)}
+.res-rows{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:22px 0}
+.rrow{padding:14px 16px;border-radius:16px;background:rgba(255,255,255,.7);border:1px solid var(--lilac)}
+.rrow.first{border-color:var(--gold);background:linear-gradient(130deg,#fff8ea,#fff)}
+.rrow small{font-size:.75rem;color:var(--goldink);font-weight:600}
+.rrow b{display:block;font-family:var(--serif);font-size:1.15rem}
+.rrow span{font-size:.85rem;color:var(--ink2)}
+.verdict{padding:22px;border-radius:18px;background:linear-gradient(130deg,var(--d2),var(--d3));color:#fff}
+.verdict small{font-family:var(--serif);font-style:italic;color:var(--champ)}
+.verdict h3{font-size:clamp(1.4rem,3.4vw,2rem);margin:6px 0 8px}
+.verdict p{color:#d4e6ea;font-size:.95rem}
+.verdict .also{margin-top:10px;font-size:.85rem;color:#b6d2d9}
+.res-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+@media(max-width:600px){.res-rows{grid-template-columns:1fr}}
+
+/* steal */
+.steal-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:30px}
+.steal-item{padding:24px}
+.steal-item .n{font-family:var(--serif);font-size:3rem;line-height:1;color:var(--soft)}
+.rulescard{margin:14px 0;padding:18px;border-radius:18px;background:linear-gradient(150deg,var(--d1),var(--d3));color:#fff;font-size:.88rem}
+.rulescard h4{font-family:var(--serif);font-weight:600;font-size:1.2rem;margin:0 0 2px;color:#fff}
+.rulescard .sub{font-family:var(--serif);font-style:italic;color:var(--champ);font-size:.9rem;margin-bottom:10px}
+.rulescard div.r{padding:8px 0;border-top:1px solid rgba(255,255,255,.14)}
+.rulescard div.r b{color:var(--champ);font-weight:600}
+pre.prompt{white-space:pre-wrap;font:400 .86rem/1.6 var(--sans);background:rgba(255,255,255,.75);border:1px solid var(--lilac);border-radius:16px;padding:16px;margin:14px 0;max-height:300px;overflow:auto}
+.btnrow{display:flex;gap:10px;flex-wrap:wrap}
+@media(max-width:860px){.steal-grid{grid-template-columns:1fr}}
+
+/* bridge */
+.bridge{padding:70px 0}
+.bridge-in{display:grid;grid-template-columns:1fr 1fr;gap:0;overflow:hidden;padding:0}
+.bridge-in>div{padding:30px}
+.bridge-in .free{background:rgba(255,255,255,.6)}
+.bridge-in .full{background:linear-gradient(140deg,rgba(232,213,242,.75),rgba(213,232,247,.75))}
+.bridge-in small{font-family:var(--serif);font-style:italic;color:var(--violet);font-size:1rem}
+.bridge-in h3{margin:6px 0 10px}
+.bridge-in p{color:var(--ink2);font-size:.95rem}
+.bridge-in .tie{margin-top:12px;color:var(--ink);font-weight:500}
+@media(max-width:760px){.bridge-in{grid-template-columns:1fr}}
+
+/* cta */
+.cta{padding:90px 0 100px;text-align:center}
+.cta h2{max-width:16em;margin:0 auto}
+.cta .tieline{max-width:34em;margin:18px auto 26px;font-size:1.05rem}
+.cta .btn-main{font-size:1.08rem;min-height:56px;padding:14px 34px}
+.send{max-width:520px;margin:44px auto 0;padding:28px;text-align:left}
+.send h3{color:#fff;font-size:1.6rem}
+.send .why{margin:8px 0 6px;font-size:.95rem}
+.send .back{font-family:var(--serif);font-style:italic;color:var(--champ);font-size:1rem;margin-bottom:16px}
+.lead-optin{display:none;gap:12px}
+.lead-optin.on{display:grid}
+.lead-optin label{font-size:.85rem;color:#cfe3e8}
+.lead-optin input:not([type=checkbox]){display:block;width:100%;margin-top:4px;padding:13px 14px;border-radius:12px;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.95);color:var(--ink);font:16px var(--sans)}
+.lo-consent{display:flex;gap:10px;align-items:flex-start;cursor:pointer}
+.lo-consent input{width:22px;height:22px;margin-top:2px;accent-color:var(--gold);flex:none}
+.lo-msg{min-height:1.3em;font-size:.9rem;color:var(--champ)}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.copy-alt{display:none}
+.copy-alt.on{display:block}
+footer{padding:40px 0 60px;text-align:center;font-size:.85rem;color:var(--ink2)}
+footer .love{font-family:var(--serif);font-style:italic;font-size:1.15rem;color:var(--ink);margin-bottom:8px}
+
+/* reveal */
+.rv-up{opacity:0;transform:translateY(26px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.8,.2,1)}
+.rv-up.in{opacity:1;transform:none}
+/* fx */
+.burst{position:fixed;width:10px;height:10px;border-radius:50%;pointer-events:none;z-index:99;background:radial-gradient(circle at 30% 30%,#fff,rgba(200,181,232,.6));border:1px solid rgba(255,255,255,.8);animation:burst .7s ease-out forwards}
+@keyframes burst{to{transform:translate(var(--dx),var(--dy)) scale(.3);opacity:0}}
+.drop{position:fixed;width:16px;height:16px;border-radius:50%;z-index:99;pointer-events:none;background:radial-gradient(circle at 32% 28%,#fff,#e8d5f2 45%,#9fd3ee);box-shadow:0 0 12px rgba(139,92,246,.5);transition:transform .9s cubic-bezier(.5,-.3,.4,1),opacity .9s}
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,120%);opacity:0;visibility:hidden;z-index:100;background:var(--d2);color:#fff;padding:12px 20px;border-radius:999px;font-size:.9rem;transition:transform .4s cubic-bezier(.34,1.56,.64,1);box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.toast.on{transform:translate(-50%,0);opacity:1;visibility:visible}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+html.calm *,html.calm *::before,html.calm *::after{animation-duration:.001s!important;animation-iteration-count:1!important;transition-duration:.15s!important}
+html.calm .bubbles{display:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.001s!important;animation-iteration-count:1!important;transition-duration:.15s!important;scroll-behavior:auto!important}.bubbles{display:none}}
+</style>
+<style id="q-css">.asked .quote{font-style:normal!important;font-weight:600}</style>
+</head>
+<body>
+<div class="bubbles" aria-hidden="true" id="bubbles"></div>
+
+<header class="bar">
+  <div class="wrap bar-in">
+    <span class="brand">Rising Sign Decoder</span>
+    <nav class="nav" aria-label="Sections">
+      <a href="#why">Why</a><a href="#story">My story</a><a href="#decoder">Your wheel</a><a href="#result">Result</a><a href="#steal">Steal this</a><a href="#next">Next step</a>
+    </nav>
+    <span class="counter" aria-live="polite" title="Your progress"><span class="pdot" id="cdot"></span><span id="ctext">0 / 6</span></span>
+    <button class="calm" id="calmBtn" aria-pressed="false" title="Turn motion down">≈ <span>Calm water</span></button>
+  </div>
+  <div class="prog" id="prog"></div>
+</header>
+
+<main>
+<!-- 1 HERO -->
+<section class="hero" id="top">
+  <div class="rays" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="hero-grid">
+      <div class="rv-up">
+        <span class="kicker">Spiritual Business Skool · Rising Sign Business Decoder (free edition)</span>
+        <h1>Why marketing feels forced, <span class="shim">in one wheel.</span></h1>
+        <p class="promise">Pick your rising sign. See the 4 houses that run your business.</p>
+        <div class="lines">
+          <p>Your money, your daily work, your career and your audience, each with one survival rule.</p>
+          <p>Then rate them and find the one house to build around first.</p>
+        </div>
+        <div class="ctas">
+          <a class="btn btn-main" href="#decoder">Spin my wheel →</a>
+          <a class="btn btn-ghost" href="#steal">Jump to Steal this</a>
+        </div>
+        <div class="chips">
+          <span class="chip">You commented <b>DECODER</b></span>
+          <span class="chip">About 10 minutes</span>
+          <span class="chip">You leave with your 4 business houses</span>
+        </div>
+      </div>
+      <div class="herowheel rv-up" id="heroWheel" aria-label="Diagram: the zodiac wheel with the front door and the four business houses. Tap a house to jump to the decoder."></div>
+    </div>
+    <div class="nums">
+      <div class="num glass rv-up"><b>12</b><span>rising signs</span></div>
+      <div class="num glass rv-up"><b>4</b><span>business houses</span></div>
+      <div class="num glass rv-up"><b>1</b><span>house to build around first</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 2 YOU ASKED -->
+<section class="asked" id="why">
+  <div class="wrap rv-up">
+    <span class="kicker">The question I get over and over</span>
+    <p class="quote">"Why does marketing feel so <span class="shim">forced</span> for me?"</p>
+    <p class="sub">Short answer: you might be marketing against your own chart.</p>
+  </div>
+</section>
+
+<!-- 3 SHORT ANSWER -->
+<section style="padding-top:20px">
+  <div class="wrap answer-grid">
+    <div class="rv-up">
+      <span class="kicker">The short answer</span>
+      <h2>Your rising sign is the <span class="shim">front door</span> of your chart.</h2>
+      <p class="lead">It's how people meet you, and how your business shows up. It also decides which sign sits in every room of your house.</p>
+      <p class="lead">Four of those rooms run your business. Tap them.</p>
+    </div>
+    <div class="house glass rv-up">
+      <div class="doorrow"><div class="doorico" aria-hidden="true"></div><div><small>The front door</small><b style="font-family:var(--serif);font-size:1.15rem">Your rising sign</b><br><span style="font-size:.85rem;color:#cfe3e8">sets the sign on every room behind it</span></div></div>
+      <div class="rooms">
+        <button class="room" aria-expanded="false"><span class="h">2ND HOUSE</span><span class="t">Money</span><span class="rv">How you earn, what you charge and what you value.</span><span class="tap">tap to open</span></button>
+        <button class="room" aria-expanded="false"><span class="h">6TH HOUSE</span><span class="t">Daily work</span><span class="rv">Your routines, your systems and how you serve.</span><span class="tap">tap to open</span></button>
+        <button class="room" aria-expanded="false"><span class="h">10TH HOUSE</span><span class="t">Career</span><span class="rv">What you're known for and how visible you get.</span><span class="tap">tap to open</span></button>
+        <button class="room" aria-expanded="false"><span class="h">11TH HOUSE</span><span class="t">Audience</span><span class="rv">Your people, your community, your following.</span><span class="tap">tap to open</span></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<svg class="wave" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40 C240 0 480 60 720 30 S1200 0 1440 30 V60 H0Z" fill="#04222a"/></svg>
+<!-- 4 MY STORY -->
+<section class="story dark" id="story" style="margin-top:-1px">
+  <div class="rays" aria-hidden="true"></div>
+  <div class="wrap story-grid">
+    <div>
+      <span class="kicker">My story</span>
+      <p class="bignum shim">I'm a Libra rising.</p>
+      <p class="phr" id="storyPhr"><span>My chart turns everything inside out: </span><span>the sign that should run partnerships runs me, </span><span>and the sign that should handle other people's money runs my own bank account.</span></p>
+      <p class="after rv-up">Once I saw it, I stopped fighting it and built my business around it.</p>
+      <p class="after rv-up" style="font-size:.92rem"><a class="lnk" href="https://aefieldi.github.io/librarising/" target="_blank" rel="noopener">Read my Libra Rising Survival Guide →</a></p>
+    </div>
+    <div class="flips rv-up">
+      <button class="flip" aria-pressed="false" aria-label="My first house. Tap to flip.">
+        <div class="flip-in">
+          <div class="face front"><small>My 1st house, the front door</small><b>Libra</b><span>Libra's natural home is the 7th house: partnerships.</span><span class="tapf">tap to flip</span></div>
+          <div class="face back"><small>Inside out</small><b>The partnership sign runs me.</b><span>So I lead with collabs, beauty and bringing people together.</span></div>
+        </div>
+      </button>
+      <button class="flip" aria-pressed="false" aria-label="My second house. Tap to flip.">
+        <div class="flip-in">
+          <div class="face front"><small>My 2nd house, money</small><b>Scorpio</b><span>Scorpio's natural home is the 8th house: other people's money.</span><span class="tapf">tap to flip</span></div>
+          <div class="face back"><small>Inside out</small><b>The other-people's-money sign runs my bank account.</b><span>Once I saw it, I stopped fighting it.</span></div>
+        </div>
+      </button>
+    </div>
+  </div>
+</section>
+<svg class="wave" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true" style="transform:scaleY(-1);margin-top:-1px"><path d="M0 40 C240 0 480 60 720 30 S1200 0 1440 30 V60 H0Z" fill="#0f4a5e"/></svg>
+
+<!-- 5+6 DECODER -->
+<section id="decoder">
+  <div class="wrap">
+    <div class="dec-head rv-up">
+      <span class="kicker">Your turn</span>
+      <h2>Tap your pearl. <span class="shim">Watch the wheel turn.</span></h2>
+      <p>Your sign rolls to the front door, then your four business houses light up. Whole-sign houses, no birth time maths needed.</p>
+    </div>
+    <div class="dec-grid">
+      <div class="wheelcol">
+        <div class="wheelbox" id="toolWheel"></div>
+        <div class="signs" id="signBtns" role="group" aria-label="Pick your rising sign"></div>
+        <p class="find">Not sure? Find it free at <a href="https://www.astro-seek.com/" target="_blank" rel="noopener">astro-seek.com</a></p>
+      </div>
+      <div class="panel glass" id="panel" aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+
+<!-- 7 RESULT -->
+<section class="result" id="result">
+  <div class="wrap">
+    <div class="res-card glass rv-up" id="resCard"></div>
+  </div>
+</section>
+
+<!-- 8 STEAL THIS -->
+<section id="steal" style="padding-top:30px">
+  <div class="wrap">
+    <div class="rv-up" style="text-align:center;max-width:36em;margin:0 auto">
+      <span class="kicker">Steal this</span>
+      <h2>Take it with you, <span class="shim">use it today.</span></h2>
+    </div>
+    <div class="steal-grid">
+      <div class="steal-item glass rv-up">
+        <span class="n">01</span>
+        <h3>Your 4 survival rules</h3>
+        <p style="color:var(--ink2);font-size:.92rem">Save it to your phone. Screenshot it. Tape it to the mirror.</p>
+        <div class="rulescard" id="rulesCard"></div>
+        <div class="btnrow"><button class="btn btn-main btn-sm" id="saveCard">Save card to my phone</button><button class="btn btn-ghost btn-sm" data-copy="rules">Copy my rules</button></div>
+        <div id="cardOut" hidden style="margin-top:16px;text-align:center"><img id="cardImg" alt="Your 4 survival rules card" style="width:100%;max-width:280px;border-radius:18px;box-shadow:0 20px 40px -20px rgba(4,34,42,.6)"><p style="font-size:.85rem;color:var(--ink2);margin-top:8px">Press and hold the card to save it to your photos.</p></div>
+      </div>
+      <div class="steal-item glass rv-up">
+        <span class="n">02</span>
+        <h3>The Claude prompt</h3>
+        <p style="color:var(--ink2);font-size:.92rem">Paste it into Claude. Get 5 content ideas and one offer idea that market in your natural energy.</p>
+        <pre class="prompt" id="promptBox"></pre>
+        <div class="btnrow"><button class="btn btn-main btn-sm" data-copy="prompt">Copy the prompt</button></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 9 BRIDGE -->
+<section class="bridge">
+  <div class="wrap">
+    <div class="bridge-in glass rv-up">
+      <div class="free"><small>What you just got</small><h3>The free slice</h3><p>Your rising sign, your 4 business houses and the one house to build around first.</p><p class="tie" id="bridgeTie"></p></div>
+      <div class="full"><small>Inside Spiritual Business Skool</small><h3>The whole ocean</h3><p>My 24/7 Spiritual Business Coach, the astrology + Human Design trainings and 100+ templates to market in your natural energy.</p><p class="tie">The full Rising Sign Business Decoder unlocks once you're a member.</p></div>
+    </div>
+  </div>
+</section>
+
+<svg class="wave" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 30 C300 60 520 0 760 28 S1180 60 1440 20 V60 H0Z" fill="#04222a"/></svg>
+<!-- 10 CTA -->
+<section class="cta dark" id="next" style="margin-top:-1px">
+  <div class="rays" aria-hidden="true"></div>
+  <div class="wrap">
+    <span class="kicker">Next step</span>
+    <h2 id="ctaHead">Find your house. <span class="shim">Then let's build there first.</span></h2>
+    <p class="tieline" id="ctaTie">This is the free slice. Inside Spiritual Business Skool, your 24/7 Spiritual Business Coach builds the plan around your chart.</p>
+    <a class="btn btn-main" href="https://www.skool.com/amanda/about" target="_blank" rel="noopener">Start my 7-day free trial</a>
+    <div class="send glass">
+      <h3>Send me your result</h3>
+      <p class="why">I read every one and reply with the one thing I'd do first. You also get your result in your inbox so it doesn't get buried in your DMs.</p>
+      <p class="back">Send me your rising sign and your 4 houses and I'll tell you the one move I'd make first.</p>
+      <form class="lead-optin" data-funnel="astro" data-page="rising-sign-decoder" novalidate>
+        <label>First name<input name="first_name" autocomplete="given-name" required></label>
+        <label>Email<input name="email" type="email" autocomplete="email" required></label>
+        <label>Instagram (optional)<input name="instagram" placeholder="@yourhandle"></label>
+        <div class="hp" aria-hidden="true"><label>Website<input name="website" tabindex="-1" autocomplete="off"></label></div>
+        <label class="lo-consent"><input type="checkbox" name="consent" required><span>Yes, Amanda can email me. Unsubscribe any time.</span></label>
+        <button class="btn btn-main" type="submit">Send it to Amanda ✨</button>
+        <p class="lo-msg" role="status"></p>
+      </form>
+      <div class="copy-alt" id="copyAlt">
+        <button class="btn btn-main" data-copy="result" style="width:100%">Copy my result</button>
+        <p style="font-size:.85rem;margin-top:10px">Then paste it in my DMs on Instagram.</p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p class="love">Made with love (and Claude) by Amanda. xoxo</p>
+    <p>A reflective, symbolic tool, not a professionally calculated chart and not a prediction. Nothing here is medical, legal or financial advice.</p>
+  </div>
+</footer>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+(function(){
+const SIGNS=[
+ {n:"Aries",g:"\u2648\uFE0E"},{n:"Taurus",g:"\u2649\uFE0E"},{n:"Gemini",g:"\u264A\uFE0E"},{n:"Cancer",g:"\u264B\uFE0E"},
+ {n:"Leo",g:"\u264C\uFE0E"},{n:"Virgo",g:"\u264D\uFE0E"},{n:"Libra",g:"\u264E\uFE0E"},{n:"Scorpio",g:"\u264F\uFE0E"},
+ {n:"Sagittarius",g:"\u2650\uFE0E"},{n:"Capricorn",g:"\u2651\uFE0E"},{n:"Aquarius",g:"\u2652\uFE0E"},{n:"Pisces",g:"\u2653\uFE0E"}];
+const HOUSES=[
+ {h:2,name:"money",label:"Money",long:"money"},
+ {h:6,name:"daily work",label:"Daily work",long:"daily work"},
+ {h:10,name:"career",label:"Career",long:"career and visibility"},
+ {h:11,name:"audience",label:"Audience",long:"audience and community"}];
+// [line, rule] per sign, per house
+const C={
+2:[
+["Money comes fast when you launch first and polish later.","Sell it before you build it. Speed is your pricing strategy."],
+["You earn through slow, high-value offers people want to keep.","Raise the price before you add more stuff."],
+["Money comes in through words, ideas and more than one stream.","Two offers at a time, max, or your streams turn into puddles."],
+["People pay you because you make them feel safe and looked after.","Charge for the care. Free nurturing is not a business model."],
+["Your income grows when your face is on the offer.","Put yourself on the sales page. Hiding costs you money."],
+["Money follows a precise, useful offer that fixes one specific thing.","Sell the fix, not the 47-step system behind it."],
+["You earn through beauty, collabs and fair, elegant offers.","Decide the price alone, then invite people in."],
+["Money comes through depth, transformation and offers that go all in.","Go deep with fewer people. Shallow volume drains you."],
+["You earn by teaching what you've lived and selling the bigger vision.","Sell the adventure, then hand them a map."],
+["Money builds slowly and stays when you treat your offer like an institution.","Play the long game. Consistency is your compound interest."],
+["You earn through original ideas, tech and community-powered offers.","Sell the thing nobody else is doing yet. Weird is your premium."],
+["Money flows through intuition and creative work, and leaks through soft boundaries.","Write the price down before the call so the vibes can't renegotiate it."]],
+6:[
+["You work in sprints, not schedules.","Batch in bursts. A rigid content calendar kills your spark."],
+["You need slow, steady rituals and a pretty workspace.","Same time, same place, same tea. Routine is your secret weapon."],
+["Your days run best with variety and lots of small tasks.","Switch tasks every hour. Boredom, not laziness, is your enemy."],
+["Your work flows when it feels like home and your moods are honoured.","Plan by your energy, not the calendar. Rest days are work days."],
+["You work best when the work feels like a performance.","Make the boring tasks fun: go live while you do them."],
+["You were born for systems, checklists and making things better.","Done beats perfect. Set a timer on the tweaking."],
+["You work best in partnership and in a beautiful, balanced setup.","Get a body double, a VA or a co-working buddy. Alone, you stall."],
+["You work in deep, private focus blocks.","Phone off, door shut, one thing. Multitasking drains you."],
+["You need freedom and room to roam in your daily work.","Work from anywhere, but keep one non-negotiable daily task."],
+["You thrive on structure, goals and visible progress.","Schedule rest like a client call, or you'll grind yourself to dust."],
+["Your days run on your own weird rules and smart tools.","Automate anything you've done three times."],
+["Your work flows in creative waves, not straight lines.","Catch ideas when they hit, then let a system hold them."]],
+10:[
+["You get known as the one who goes first.","Be the pioneer in your niche. Say the bold thing first."],
+["You're known for quality, consistency and things that last.","Become the reliable one. Show up the same way every week."],
+["You get known for your voice: talking, writing, explaining.","Pick one platform for your words and own it."],
+["You're known as the safe, nurturing one people trust.","Let your audience feel like family, but keep CEO boundaries."],
+["You're meant to be seen. Your career grows on stage.","Show your face. Faceless content is a costume on you."],
+["You're known as the expert who actually helps.","Teach the how. Useful beats impressive for you."],
+["You're known for taste, beauty and bringing people together.","Collabs are your fastest route to visibility."],
+["You're known for depth, truth and transformation.","Say the thing nobody else will. Your edge is your visibility."],
+["You're known as the teacher, the traveller, the big-picture one.","Teach what you've lived. Your story is the syllabus."],
+["You're known as the authority people respect.","Show your receipts. Authority is your brand."],
+["You're known as the innovator, a step ahead of everyone.","Talk about the future of your niche. Be early, loudly."],
+["You're known for intuition, creativity and spiritual depth.","Lead with the feeling, then give them one clear next step."]],
+11:[
+["Your people are action-takers who want to start now.","Give them challenges and quick wins, not long courses."],
+["Your people are loyal, slow to commit, and stay once they do.","Nurture longer. Your people buy on the fifth touch, not the first."],
+["Your people are curious, chatty and love a conversation.","Ask a question in every post. Your community lives in the comments."],
+["Your people want to feel they belong somewhere.","Build a home, not a funnel: names, rituals, inside jokes."],
+["Your people want to be seen and celebrated too.","Spotlight your members. Their wins are your marketing."],
+["Your people want practical help and clear steps.","Give them checklists and templates. Useful builds your crowd."],
+["Your people love beauty, harmony and connection.","Make your community gorgeous and fair. Aesthetics are retention."],
+["Your people want depth, privacy and real talk.","Go deep in a small room. A private community beats a big feed."],
+["Your people are seekers who love big ideas and growth.","Give them a philosophy to belong to, not just a group chat."],
+["Your people are ambitious and want results.","Show the path from where they are to the goal, with milestones."],
+["Your people are the misfits and the early adopters.","Build a movement around one shared idea."],
+["Your people are sensitive, spiritual and creative.","Hold space, then hold boundaries. Gentle structure keeps them safe."]]};
+const STYLE=[
+"You market best by going first, fast and bold.",
+"You market best slow, sensory and consistent: the same beautiful thing, over and over.",
+"You market best by talking: quick takes, conversations, lots of ideas.",
+"You market best by making people feel at home with you.",
+"You market best centre stage: face on camera, heart on sleeve.",
+"You market best by being useful: show the how, step by step.",
+"You market best through beauty, collabs and charming people in.",
+"You market best with depth and mystery: say the real thing, reveal a little at a time.",
+"You market best by teaching big ideas and telling your adventures.",
+"You market best with authority: results, receipts and a clear path.",
+"You market best by being the original: new ideas, your own rules.",
+"You market best through feeling: stories, intuition and creative flow."];
+
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const KEY='rsd-free-v1';
+let S={rising:null,ratings:{},ignored:[],noneIgn:false,calm:false,tab:0};
+try{const s=JSON.parse(localStorage.getItem(KEY)||'null');if(s)S=Object.assign(S,s)}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+const calm=()=>reduce||S.calm;
+const $=s=>document.querySelector(s);
+const signAt=h=>(S.rising+h-1)%12;
+const esc=t=>String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+
+/* ---------- geometry ---------- */
+const NS='http://www.w3.org/2000/svg';
+const P=(cx,cy,r,a)=>[cx+r*Math.cos(a*Math.PI/180),cy+r*Math.sin(a*Math.PI/180)];
+function sector(cx,cy,r0,r1,a0,a1){const A=P(cx,cy,r1,a0),B=P(cx,cy,r1,a1),Cc=P(cx,cy,r0,a1),D=P(cx,cy,r0,a0);
+ return `M${A} A${r1} ${r1} 0 0 1 ${B} L${Cc} A${r0} ${r0} 0 0 0 ${D}Z`;}
+const hAng=k=>180-30*(k-1); // house k centre angle (screen degrees), house 1 at the left = front door
+const defs=`<defs>
+<radialGradient id="ocean" cx="50%" cy="45%" r="60%"><stop offset="0" stop-color="#0f4a5e"/><stop offset=".65" stop-color="#062e36"/><stop offset="1" stop-color="#04222a"/></radialGradient>
+<linearGradient id="opalRing" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#89CFF0"/><stop offset=".35" stop-color="#E8D5F2"/><stop offset=".65" stop-color="#F1DBA6"/><stop offset="1" stop-color="#C8B5E8"/></linearGradient>
+<radialGradient id="pearlG" cx="35%" cy="30%" r="70%"><stop offset="0" stop-color="#fff"/><stop offset=".4" stop-color="#efe4fb"/><stop offset=".75" stop-color="#bfe2f5"/><stop offset="1" stop-color="#cdb6ea"/></radialGradient>
+<radialGradient id="doorG" cx="50%" cy="40%" r="60%"><stop offset="0" stop-color="#fff6dd"/><stop offset=".6" stop-color="#F1DBA6"/><stop offset="1" stop-color="#D9AE5C"/></radialGradient>
+<filter id="glow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>`;
+function door(cx,cy,r){const [x,y]=P(cx,cy,r,180);
+ return `<g filter="url(#glow)"><path d="M${x-14} ${y+20} V${y-6} a14 14 0 0 1 28 0 V${y+20}Z" fill="url(#doorG)"/><circle cx="${x+7}" cy="${y+6}" r="2" fill="#04222a"/></g>`;}
+
+/* ---------- hero wheel ---------- */
+(function hero(){
+ const cx=220,cy=220;let s=`<svg viewBox="0 0 440 440" role="img" aria-label="Zodiac wheel: front door at the left, houses 2, 6, 10 and 11 outlined in gold">${defs}
+ <circle cx="${cx}" cy="${cy}" r="206" fill="url(#ocean)"/><circle cx="${cx}" cy="${cy}" r="206" fill="none" stroke="url(#opalRing)" stroke-width="3"/>
+ <circle cx="${cx}" cy="${cy}" r="60" fill="none" stroke="rgba(241,219,166,.35)"/>`;
+ for(let k=1;k<=12;k++){const a=hAng(k);const biz=[2,6,10,11].includes(k);
+  if(!biz){s+=`<path d="${sector(cx,cy,60,178,a-15,a+15)}" fill="rgba(255,255,255,.03)" stroke="rgba(213,232,247,.18)"/>`;
+   const [tx,ty]=P(cx,cy,78,a);s+=`<text x="${tx}" y="${ty}" fill="rgba(213,232,247,.45)" font-size="11" font-family="Poppins" text-anchor="middle" dominant-baseline="middle">${k}</text>`;}}
+ HOUSES.forEach(H=>{const a=hAng(H.h);const [tx,ty]=P(cx,cy,128,a);const [nx,ny]=P(cx,cy,80,a);
+  s+=`<g class="hz" role="link" tabindex="0" data-h="${H.h}" aria-label="House ${H.h}, ${H.long}. Jump to the decoder."><path d="${sector(cx,cy,60,178,a-15,a+15)}" fill="rgba(241,219,166,.12)" stroke="#D9AE5C" stroke-width="2.2" filter="url(#glow)"/>
+  <text x="${nx}" y="${ny}" fill="#F1DBA6" font-size="13" font-weight="600" font-family="Poppins" text-anchor="middle" dominant-baseline="middle">${H.h}</text>
+  <text x="${tx}" y="${ty}" fill="#fff" font-size="15" font-style="italic" font-family="Playfair Display" text-anchor="middle" dominant-baseline="middle">${H.label}</text></g>`;});
+ // sign ring ticks as pearls
+ for(let i=0;i<12;i++){const [x,y]=P(cx,cy,193,180-30*i+15);s+=`<circle cx="${x}" cy="${y}" r="3.2" fill="url(#pearlG)"/>`;}
+ s+=door(cx,cy,192);
+ const [lx,ly]=P(cx,cy,150,180);
+ s+=`<text x="${lx+2}" y="${ly+4}" fill="#F1DBA6" font-size="12" font-style="italic" font-family="Playfair Display" text-anchor="middle">front door</text>
+ <text x="${cx}" y="${cy-6}" fill="#fff" font-size="15" font-family="Playfair Display" font-style="italic" text-anchor="middle">your</text>
+ <text x="${cx}" y="${cy+14}" fill="#F1DBA6" font-size="15" font-family="Playfair Display" font-style="italic" text-anchor="middle">business</text></svg>`;
+ $('#heroWheel').innerHTML=s;
+ $('#heroWheel').querySelectorAll('.hz').forEach(g=>{const go=()=>{const i=HOUSES.findIndex(H=>H.h==g.dataset.h);S.tab=i;save();renderPanel();$('#decoder').scrollIntoView({behavior:calm()?'auto':'smooth'});};
+  g.addEventListener('click',go);g.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();go()}});});
+})();
+
+/* ---------- tool wheel ---------- */
+const TW={cx:200,cy:200,R:0,anim:null};
+(function tool(){
+ const {cx,cy}=TW;let s=`<svg viewBox="0 0 400 400" role="group" aria-label="Zodiac wheel. Tap a pearl to choose your rising sign.">${defs}
+ <circle cx="${cx}" cy="${cy}" r="196" fill="url(#ocean)"/><circle cx="${cx}" cy="${cy}" r="196" fill="none" stroke="url(#opalRing)" stroke-width="3"/>
+ <circle cx="${cx}" cy="${cy}" r="150" fill="none" stroke="rgba(213,232,247,.25)"/>`;
+ for(let k=1;k<=12;k++){const a=hAng(k);const biz=[2,6,10,11].includes(k);
+  s+=`<path class="${biz?'bh':''}" id="hs${k}" d="${sector(cx,cy,56,150,a-15,a+15)}" fill="rgba(255,255,255,${biz?.06:.025})" stroke="${biz?'rgba(217,174,92,.7)':'rgba(213,232,247,.16)'}" stroke-width="${biz?1.6:1}"/>`;
+  const [nx,ny]=P(cx,cy,72,a);s+=`<text x="${nx}" y="${ny}" fill="${biz?'#F1DBA6':'rgba(213,232,247,.45)'}" font-size="${biz?12:10}" font-weight="${biz?600:400}" font-family="Poppins" text-anchor="middle" dominant-baseline="middle">${k}</text>`;
+  if(biz){const H=HOUSES.find(x=>x.h===k);const [tx,ty]=P(cx,cy,112,a);s+=`<text x="${tx}" y="${ty}" fill="rgba(255,255,255,.85)" font-size="12" font-style="italic" font-family="Playfair Display" text-anchor="middle" dominant-baseline="middle">${H.label}</text>`;}}
+ s+=`<circle cx="${cx}" cy="${cy}" r="56" fill="#04222a" stroke="rgba(241,219,166,.4)"/>
+ <text id="midA" x="${cx}" y="${cy-4}" fill="#F1DBA6" font-size="13" font-style="italic" font-family="Playfair Display" text-anchor="middle">pick your</text>
+ <text id="midB" x="${cx}" y="${cy+15}" fill="#fff" font-size="13" font-family="Poppins" text-anchor="middle">rising sign</text>`;
+ s+=`<g id="pearls">`;
+ SIGNS.forEach((g,i)=>{s+=`<g class="pearl" id="pl${i}" role="button" tabindex="0" aria-label="${g.n} rising">
+  <circle r="24" fill="transparent"/><circle class="pring" r="20" fill="none" stroke="rgba(255,255,255,0)"/>
+  <circle class="pc" r="17" fill="url(#pearlG)" stroke="#fff" stroke-width="1"/>
+  <text y="1" fill="#0b2f3a" font-size="16" text-anchor="middle" dominant-baseline="middle" style="font-family:'Segoe UI Symbol','Apple Symbols',serif">${g.g}</text></g>`;});
+ {const [dx,dy]=P(cx,cy,176,180);const [lx,ly]=P(cx,cy,112,180);
+ s+=`</g><g id="doorMark" filter="url(#glow)"><path d="M${dx-21} ${dy+21} V${dy-1} a21 21 0 0 1 42 0 V${dy+21}" fill="rgba(241,219,166,.18)" stroke="#F1DBA6" stroke-width="2.5"/></g>
+ <text x="${lx}" y="${ly-6}" fill="#F1DBA6" font-size="12" font-style="italic" font-family="Playfair Display" text-anchor="middle">front</text>
+ <text x="${lx}" y="${ly+9}" fill="#F1DBA6" font-size="12" font-style="italic" font-family="Playfair Display" text-anchor="middle">door</text></svg>`;}
+ $('#toolWheel').innerHTML=s;
+ SIGNS.forEach((g,i)=>{const el=$('#pl'+i);el.addEventListener('click',e=>pick(i,e));el.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();pick(i,e)}});});
+ // pearl button grid
+ $('#signBtns').innerHTML=SIGNS.map((g,i)=>`<button class="sbtn" data-i="${i}" aria-pressed="false"><span class="g" aria-hidden="true">${g.g}</span>${g.n}</button>`).join('');
+ $('#signBtns').querySelectorAll('.sbtn').forEach(b=>b.addEventListener('click',e=>pick(+b.dataset.i,e)));
+})();
+function placePearls(R){const {cx,cy}=TW;SIGNS.forEach((g,i)=>{const [x,y]=P(cx,cy,176,180-30*i+R);document.getElementById('pl'+i).setAttribute('transform',`translate(${x.toFixed(2)} ${y.toFixed(2)})`);});
+ // door hides the pearl at 180; nudge door outward visually: keep pearl on top of door
+}
+function lightHouses(on,instant){HOUSES.forEach((H,j)=>{const el=document.getElementById('hs'+H.h);el.classList.remove('lit');if(on){if(instant)el.classList.add('lit');else setTimeout(()=>el.classList.add('lit'),j*380);}});}
+function spinTo(r,instant){
+ const target=30*r; // sign r at angle 180 needs R=30r
+ let from=TW.R;let delta=((target-from)%360+540)%360-180; if(Math.abs(delta)<1&&!instant)delta=360; // full turn when re-picking same
+ const to=from+delta;cancelAnimationFrame(TW.anim);lightHouses(false,true);
+ if(instant||calm()){TW.R=to;placePearls(TW.R);lightHouses(true,true);return;}
+ const dur=1700+Math.abs(delta)*3;const t0=performance.now();
+ const ease=t=>1-Math.pow(1-t,4)*(1+0*t);
+ const step=now=>{const t=Math.min(1,(now-t0)/dur);TW.R=from+delta*(1-Math.pow(1-t,3));placePearls(TW.R);
+  if(t<1)TW.anim=requestAnimationFrame(step);else{TW.R=to;placePearls(TW.R);lightHouses(true,false);}};
+ TW.anim=requestAnimationFrame(step);
+}
+// move pearls group after door so pearls render above
+(function(){const sv=$('#toolWheel svg');sv.appendChild(document.getElementById('pearls'));})();
+placePearls(0);
+
+/* ---------- fx ---------- */
+function burst(x,y){if(calm())return;for(let i=0;i<9;i++){const b=document.createElement('span');b.className='burst';const a=Math.random()*6.28,d=30+Math.random()*30;b.style.left=x-5+'px';b.style.top=y-5+'px';b.style.setProperty('--dx',Math.cos(a)*d+'px');b.style.setProperty('--dy',Math.sin(a)*d+'px');document.body.appendChild(b);setTimeout(()=>b.remove(),750);}}
+function dropPearl(x,y){if(calm())return;const c=$('#cdot').getBoundingClientRect();const p=document.createElement('span');p.className='drop';p.style.left=x-8+'px';p.style.top=y-8+'px';document.body.appendChild(p);
+ requestAnimationFrame(()=>requestAnimationFrame(()=>{p.style.transform=`translate(${c.left+6-x}px,${c.top+6-y}px) scale(.7)`;p.style.opacity='.4'}));setTimeout(()=>p.remove(),950);}
+function fxAt(e){let x,y;if(e&&e.clientX){x=e.clientX;y=e.clientY}else if(e&&e.currentTarget&&e.currentTarget.getBoundingClientRect){const r=e.currentTarget.getBoundingClientRect();x=r.left+r.width/2;y=r.top+r.height/2}else return;burst(x,y);dropPearl(x,y);}
+function toast(t){const el=$('#toast');el.textContent=t;el.classList.add('on');clearTimeout(el._t);el._t=setTimeout(()=>el.classList.remove('on'),2200);}
+
+/* ---------- state actions ---------- */
+function pick(i,e){if(i!==S.rising){S.ratings={};S.ignored=[];S.noneIgn=false;}S.rising=i;S.tab=0;save();fxAt(e);spinTo(i,false);renderAll();}
+function rate(h,v,e){S.ratings[h]=v;save();fxAt(e);renderAll();}
+function toggleIgn(h,e){const k=S.ignored.indexOf(h);if(k>-1)S.ignored.splice(k,1);else{S.ignored.push(h);S.noneIgn=false;}save();fxAt(e);renderAll();}
+
+function progress(){let n=0;if(S.rising!==null)n++;HOUSES.forEach(H=>{if(S.ratings[H.h])n++});if(S.ignored.length||S.noneIgn)n++;return n;}
+function firstHouse(){
+ if(S.rising===null)return null;
+ const rated=HOUSES.filter(H=>S.ratings[H.h]);if(rated.length<4)return null;
+ const pool=S.ignored.length?HOUSES.filter(H=>S.ignored.includes(H.h)):HOUSES;
+ let best=pool[0];pool.forEach(H=>{if(S.ratings[H.h]>S.ratings[best.h])best=H});
+ return {house:best,why:S.ignored.length?'It feels the most true, and your marketing ignores it. That is natural energy you are leaving on the table.':'It feels the most true right now. Lean your marketing into it before anything else.'};
+}
+function forcing(){const rated=HOUSES.filter(H=>S.ratings[H.h]);if(rated.length<4)return null;let w=HOUSES[0];HOUSES.forEach(H=>{if(S.ratings[H.h]<S.ratings[w.h])w=H});return w;}
+
+/* ---------- render ---------- */
+function renderPanel(){
+ const p=$('#panel');
+ if(S.rising===null){p.innerHTML=`<div class="locked"><span class="lk">Your houses are waiting behind the door.</span>Tap your rising sign on the wheel or the pearls below it.</div>`;return;}
+ const H=HOUSES[S.tab],si=signAt(H.h),[line,rule]=C[H.h][si],r=S.ratings[H.h]||0,ig=S.ignored.includes(H.h);
+ p.innerHTML=`<span class="kicker" style="margin:0">Your marketing style in one line</span>
+ <p class="style-line">${SIGNS[S.rising].n} rising: ${STYLE[S.rising]}</p>
+ <div class="htabs" role="tablist" aria-label="Your four business houses">${HOUSES.map((x,j)=>`<button class="htab ${S.ratings[x.h]?'done':''}" role="tab" aria-selected="${j===S.tab}" data-j="${j}"><b>${x.h}${x.h===2?'nd':'th'}</b>${x.label}</button>`).join('')}</div>
+ <div class="hcard" role="tabpanel">
+  <div class="hc-top"><div class="hc-sign" aria-hidden="true">${SIGNS[si].g}</div><div><small>${H.h}${H.h===2?'nd':'th'} house · ${H.long}</small><h3>${SIGNS[si].n}</h3></div></div>
+  <p class="hc-line">${line}</p>
+  <div class="rule"><b>Survival rule</b>${rule}</div>
+  <div class="rate"><p>How true does this feel this month?</p>
+   <div class="rpearls" role="radiogroup" aria-label="Rate 1 to 5">${[1,2,3,4,5].map(v=>`<button class="rp ${v<=r?'on':''}" role="radio" aria-checked="${v===r}" data-v="${v}" aria-label="${v} out of 5">${v}</button>`).join('')}</div>
+   <div class="rlab"><span>not me</span><span>so me</span></div></div>
+  <label class="ign ${ig?'on':''}"><input type="checkbox" ${ig?'checked':''} id="ignBox"> My marketing ignores this house</label>
+  <div class="hnav"><button class="btn btn-ghost btn-sm" id="prevH" ${S.tab===0?'disabled style="opacity:.4"':''}>← Previous</button>
+  ${S.tab<3?`<button class="btn btn-main btn-sm" id="nextH">Next house →</button>`:`<a class="btn btn-main btn-sm" href="#result">See my result →</a>`}</div>
+  ${S.tab===3?`<label class="none-ign"><input type="checkbox" id="noneIgn" ${S.noneIgn?'checked':''}> Honestly? My marketing ignores none of them.</label>`:''}
+ </div>`;
+ p.querySelectorAll('.htab').forEach(b=>b.onclick=()=>{S.tab=+b.dataset.j;save();renderPanel();p.querySelector('.htab[aria-selected=true]').focus();});
+ p.querySelector('[role=tablist]').onkeydown=e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){S.tab=(S.tab+(e.key==='ArrowRight'?1:3))%4;save();renderPanel();p.querySelector('.htab[aria-selected=true]').focus();}};
+ p.querySelectorAll('.rp').forEach(b=>b.onclick=e=>rate(H.h,+b.dataset.v,e));
+ $('#ignBox').onchange=e=>toggleIgn(H.h,{currentTarget:e.target.parentNode});
+ const n=$('#nextH');if(n)n.onclick=()=>{S.tab++;save();renderPanel();};
+ const pv=$('#prevH');if(pv)pv.onclick=()=>{if(S.tab>0){S.tab--;save();renderPanel();}};
+ const ni=$('#noneIgn');if(ni)ni.onchange=e=>{S.noneIgn=e.target.checked;if(S.noneIgn)S.ignored=[];save();fxAt({currentTarget:e.target.parentNode});renderAll();};
+}
+function resultText(){
+ if(S.rising===null)return 'Pick your rising sign in the Rising Sign Business Decoder to build your result.';
+ const f=firstHouse(),w=forcing();
+ let t=`My Rising Sign Business Decoder result (free edition)\n\nRising sign: ${SIGNS[S.rising].n}\nMy marketing style: ${STYLE[S.rising]}\n\nMy 4 business houses:\n`;
+ HOUSES.forEach(H=>{const si=signAt(H.h);const [l,r]=C[H.h][si];t+=`- ${H.h}${H.h===2?'nd':'th'} house (${H.long}): ${SIGNS[si].n}. ${l} Feels ${S.ratings[H.h]?S.ratings[H.h]+'/5':'(not rated yet)'} true this month.${S.ignored.includes(H.h)?' My marketing ignores this house.':''}\n  Survival rule: ${r}\n`;});
+ if(S.noneIgn)t+=`\nMy marketing ignores none of them (so I say).\n`;
+ if(f)t+=`\nThe house to build around first: ${f.house.h}${f.house.h===2?'nd':'th'} house (${f.house.long}), ${SIGNS[signAt(f.house.h)].n}. ${f.why}\n`;
+ if(f&&w&&w.h!==f.house.h)t+=`Where I'm forcing it: ${w.h}${w.h===2?'nd':'th'} house (${w.long}), it feels least like me.\n`;
+ return t;
+}
+function rulesText(){if(S.rising===null)return '';let t=`My 4 survival rules (${SIGNS[S.rising].n} rising)\n`;HOUSES.forEach(H=>{t+=`\n${H.label} (${SIGNS[signAt(H.h)].n}): ${C[H.h][signAt(H.h)][1]}`});return t;}
+function promptText(){
+ const r=S.rising===null?'[sign]':SIGNS[S.rising].n;
+ const hs=S.rising===null?'[signs]':(()=>{const n=HOUSES.map(H=>SIGNS[signAt(H.h)].n);return n.slice(0,3).join(', ')+' and '+n[3]})();
+ const res=S.rising===null?'[paste]':resultText();
+ return `My rising sign is ${r}. My 2nd, 6th, 10th and 11th houses are ${hs}. Here's my result from the free Rising Sign Business Decoder:\n\n${res}\nGive me 5 content ideas and one offer idea that market in my natural energy, not against it.`;
+}
+function renderResult(){
+ const n=progress(),rc=$('#resCard');
+ const meter=`<div class="meter" aria-label="${n} of 6 steps done">${[0,1,2,3,4,5].map(i=>`<i class="${i<n?'on':''}"></i>`).join('')}<span style="font-size:.85rem;margin-left:6px;color:var(--ink2)">${n} / 6</span></div>`;
+ if(S.rising===null){rc.innerHTML=`<div class="res-top"><div><span class="kicker">Your result</span><h2>Your rising sign, your 4 business houses and the one house to build around first.</h2></div>${meter}</div><p style="margin-top:16px;color:var(--ink2)">It builds itself from your picks. <a href="#decoder" style="color:var(--violet)">Start with your rising sign →</a></p>`;return;}
+ const f=firstHouse(),w=forcing();
+ rc.innerHTML=`<div class="res-top"><div><span class="kicker">Your result</span><h2>${SIGNS[S.rising].n} rising, <span class="shim">decoded.</span></h2></div>${meter}</div>
+ <p style="margin-top:10px;color:var(--ink2)">${STYLE[S.rising]}</p>
+ <div class="res-rows">${HOUSES.map(H=>{const si=signAt(H.h);return `<div class="rrow ${f&&f.house.h===H.h?'first':''}"><small>${H.h}${H.h===2?'ND':'TH'} HOUSE · ${H.long.toUpperCase()}${S.ignored.includes(H.h)?' · IGNORED':''}</small><b>${SIGNS[si].n} ${S.ratings[H.h]?`<span style="font-family:var(--sans);font-size:.8rem;color:var(--ink2)">feels ${S.ratings[H.h]}/5</span>`:''}</b><span>${C[H.h][si][1]}</span></div>`}).join('')}</div>
+ ${f?`<div class="verdict"><small>The one house to build around first</small><h3>${f.house.h}${f.house.h===2?'nd':'th'} house: ${f.house.long}, in ${SIGNS[signAt(f.house.h)].n}.</h3><p>${f.why}</p><p style="margin-top:8px"><b style="color:#F1DBA6">Your rule:</b> ${C[f.house.h][signAt(f.house.h)][1]}</p>${w&&w.h!==f.house.h?`<p class="also">Where you're forcing it: your ${w.long} house feels least like you. Stop copying what works for other people there.</p>`:''}</div>`
+ :`<div class="verdict"><small>Almost there</small><h3>Rate all 4 houses to reveal the one to build around first.</h3><p>${4-HOUSES.filter(H=>S.ratings[H.h]).length} left to rate. Tick any house your marketing ignores.</p></div>`}
+ <div class="res-actions"><button class="btn btn-main btn-sm" data-copy="result">Copy my result</button><a class="btn btn-ghost btn-sm" href="#next">Send it to Amanda</a></div>`;
+ rc.querySelector('[data-copy]').onclick=e=>copy('result',e);
+}
+function renderSteal(){
+ const rc=$('#rulesCard');
+ if(S.rising===null)rc.innerHTML=`<h4>Your 4 survival rules</h4><p class="sub">Pick your rising sign to fill this card.</p>`;
+ else rc.innerHTML=`<h4>My 4 survival rules</h4><p class="sub">${SIGNS[S.rising].n} rising · Rising Sign Business Decoder</p>${HOUSES.map(H=>{const si=signAt(H.h);return `<div class="r"><b>${H.label} · ${SIGNS[si].n}</b><br>${C[H.h][si][1]}</div>`}).join('')}`;
+ $('#promptBox').textContent=promptText();
+}
+function renderCTA(){
+ const f=firstHouse();
+ if(f){const sg=SIGNS[signAt(f.house.h)].n;
+  $('#ctaHead').innerHTML=`You flagged <span class="shim">${f.house.long}</span>. Let's build there first.`;
+  $('#ctaTie').textContent=`Your ${f.house.h}${f.house.h===2?'nd':'th'} house is in ${sg}. Your 24/7 Spiritual Business Coach builds the plan around it, inside Spiritual Business Skool.`;
+  $('#bridgeTie').textContent=`You found your ${f.house.long} house in ${sg}. The full Decoder reads all twelve.`;}
+ else if(S.rising!==null){$('#ctaHead').innerHTML=`${SIGNS[S.rising].n} rising? <span class="shim">Let's market in your natural energy.</span>`;
+  $('#ctaTie').textContent=`Your 24/7 Spiritual Business Coach builds the plan around your 4 houses, inside Spiritual Business Skool.`;
+  $('#bridgeTie').textContent=`You've got your 4 houses. The full Decoder reads all twelve.`;}
+ else{$('#bridgeTie').textContent='';}
+}
+function renderMid(){
+ const a=$('#midA'),b=$('#midB');
+ if(S.rising===null){a.textContent='pick your';b.textContent='rising sign';}else{a.textContent=SIGNS[S.rising].n;b.textContent='rising';}
+ document.querySelectorAll('.sbtn').forEach(x=>x.setAttribute('aria-pressed',+x.dataset.i===S.rising));
+}
+function renderCounter(){const n=progress();$('#ctext').textContent=`${n} / 6`;}
+function renderAll(){renderPanel();renderResult();renderSteal();renderCTA();renderMid();renderCounter();}
+
+/* ---------- copy ---------- */
+function copyText(t){
+ if(navigator.clipboard&&window.isSecureContext){return navigator.clipboard.writeText(t).catch(()=>fallback(t));}
+ return Promise.resolve(fallback(t));
+ function fallback(t){const ta=document.createElement('textarea');ta.value=t;ta.setAttribute('readonly','');ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();try{document.execCommand('copy')}catch(e){}ta.remove();}
+}
+function copy(kind,e){
+ if(S.rising===null&&kind!=='prompt'){toast('Pick your rising sign first');$('#decoder').scrollIntoView({behavior:calm()?'auto':'smooth'});return;}
+ const t=kind==='rules'?rulesText():kind==='prompt'?promptText():resultText();
+ copyText(t).then(()=>{toast('Copied. Go paste it somewhere gorgeous.');fxAt(e);});
+}
+document.querySelectorAll('[data-copy]').forEach(b=>b.addEventListener('click',e=>copy(b.dataset.copy,e)));
+
+/* ---------- save card PNG ---------- */
+$('#saveCard').onclick=e=>{
+ if(S.rising===null){toast('Pick your rising sign first');return;}
+ const W=1080,Hh=1920,cv=document.createElement('canvas');cv.width=W;cv.height=Hh;const x=cv.getContext('2d');
+ const g=x.createLinearGradient(0,0,W,Hh);g.addColorStop(0,'#04222a');g.addColorStop(.6,'#062e36');g.addColorStop(1,'#0f4a5e');x.fillStyle=g;x.fillRect(0,0,W,Hh);
+ const o=x.createRadialGradient(W*.8,200,10,W*.8,200,700);o.addColorStop(0,'rgba(200,181,232,.35)');o.addColorStop(1,'rgba(200,181,232,0)');x.fillStyle=o;x.fillRect(0,0,W,Hh);
+ const o2=x.createRadialGradient(150,Hh-200,10,150,Hh-200,700);o2.addColorStop(0,'rgba(137,207,240,.25)');o2.addColorStop(1,'rgba(137,207,240,0)');x.fillStyle=o2;x.fillRect(0,0,W,Hh);
+ x.fillStyle='#F1DBA6';x.font='italic 500 44px "Playfair Display", Georgia, serif';x.fillText('Rising Sign Business Decoder',90,200);
+ x.fillStyle='#ffffff';x.font='600 96px "Playfair Display", Georgia, serif';x.fillText('My 4 survival rules',90,330);
+ x.fillStyle='#d4e6ea';x.font='400 44px Poppins, sans-serif';x.fillText(SIGNS[S.rising].n+' rising',90,410);
+ function wrap(t,X,Y,maxW,lh){const w=t.split(' ');let line='';for(const word of w){const test=line+word+' ';if(x.measureText(test).width>maxW&&line){x.fillText(line,X,Y);line=word+' ';Y+=lh}else line=test}x.fillText(line,X,Y);return Y+lh;}
+ let y=540;HOUSES.forEach(H=>{const si=signAt(H.h);x.strokeStyle='rgba(241,219,166,.5)';x.lineWidth=2;x.beginPath();x.moveTo(90,y-60);x.lineTo(W-90,y-60);x.stroke();
+  x.fillStyle='#F1DBA6';x.font='600 40px Poppins, sans-serif';x.fillText(`${H.label} · ${SIGNS[si].n}`,90,y);
+  x.fillStyle='#ffffff';x.font='400 46px Poppins, sans-serif';y=wrap(C[H.h][si][1],90,y+70,W-180,64)+60;});
+ x.fillStyle='#F1DBA6';x.font='italic 500 38px "Playfair Display", Georgia, serif';x.fillText('Spiritual Business Skool · Amanda',90,Hh-110);
+ const a=document.createElement('a');a.download=`My ${SIGNS[S.rising].n} Rising Survival Rules.png`;
+ let url;try{url=cv.toDataURL('image/png')}catch(err){toast('Could not draw the card here. Screenshot it instead.');return;}
+ $('#cardImg').src=url;$('#cardOut').hidden=false;fxAt(e);
+ try{a.href=url;document.body.appendChild(a);a.click();a.remove();}catch(err){}
+ toast('Your card is ready. Press and hold to save it.');
+};
+
+/* ---------- rooms + flips ---------- */
+document.querySelectorAll('.room').forEach(b=>b.onclick=e=>{const o=b.getAttribute('aria-expanded')==='true';b.setAttribute('aria-expanded',!o);if(!o)burst(e.clientX||b.getBoundingClientRect().left+40,e.clientY||b.getBoundingClientRect().top+20);});
+document.querySelectorAll('.flip').forEach(b=>b.onclick=()=>{b.classList.toggle('on');b.setAttribute('aria-pressed',b.classList.contains('on'));});
+
+/* ---------- form ---------- */
+const f=document.querySelector('form.lead-optin');
+if(location.hostname==='aefieldi.github.io'){f.classList.add('on');}else{$('#copyAlt').classList.add('on');}
+f.addEventListener('submit',async ev=>{ev.preventDefault();const msg=f.querySelector('.lo-msg');
+ const name=f.first_name.value.trim(),email=f.email.value.trim();
+ if(!name||!/^\S+@\S+\.\S+$/.test(email)){msg.textContent='Add your first name and a real email.';return;}
+ if(!f.consent.checked){msg.textContent='Tick the box so I can email you.';return;}
+ const btn=f.querySelector('button[type=submit]');btn.disabled=true;msg.textContent='Sending…';
+ try{const r=await fetch('https://dzevfnonycfvczinicdk.supabase.co/functions/v1/lead-optin',{method:'POST',headers:{'Content-Type':'application/json'},
+  body:JSON.stringify({first_name:name,email:email,instagram:f.instagram.value.trim(),funnel:f.dataset.funnel,page:f.dataset.page,consent:true,consent_text:f.querySelector('.lo-consent span').textContent.trim(),website:f.website.value,result:resultText()})});
+  if(!r.ok)throw new Error(r.status);msg.textContent='Sent. Check your inbox (and promotions) in the next day or two.';f.reset();}
+ catch(err){msg.textContent='That did not go through. Try again in a minute.';btn.disabled=false;}
+});
+
+/* ---------- calm water ---------- */
+function applyCalm(){document.documentElement.classList.toggle('calm',!!S.calm);$('#calmBtn').setAttribute('aria-pressed',!!S.calm);$('#calmBtn').querySelector('span').textContent=S.calm?'Calm water on':'Calm water';}
+$('#calmBtn').onclick=()=>{S.calm=!S.calm;save();applyCalm();};
+applyCalm();
+
+/* ---------- bubbles ---------- */
+if(!reduce){const bb=$('#bubbles');for(let i=0;i<14;i++){const b=document.createElement('i');const s=6+Math.random()*22;b.style.width=b.style.height=s+'px';b.style.left=Math.random()*100+'%';b.style.animationDuration=(18+Math.random()*22)+'s';b.style.animationDelay=(-Math.random()*30)+'s';bb.appendChild(b);}}
+
+/* ---------- reveal, phrases, nav, progress ---------- */
+const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}}),{threshold:.15});
+document.querySelectorAll('.rv-up').forEach(el=>io.observe(el));
+const phr=$('#storyPhr');phr.querySelectorAll('span').forEach((s,i)=>s.style.transitionDelay=(i*.7)+'s');io.observe(phr);
+const links=[...document.querySelectorAll('.nav a')];
+const secs=links.map(a=>document.querySelector(a.getAttribute('href')));
+addEventListener('scroll',()=>{const h=document.documentElement;$('#prog').style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%';
+ let cur=-1;secs.forEach((s,i)=>{if(s&&s.getBoundingClientRect().top<120)cur=i});links.forEach((a,i)=>a.classList.toggle('on',i===cur));},{passive:true});
+
+/* ---------- init ---------- */
+if(S.rising!==null)spinTo(S.rising,true);
+renderAll();
+})();
+</script>
+</body>
+</html>
